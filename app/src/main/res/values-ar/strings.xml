@@ -1,0 +1,741 @@
+<resources>
+    <string name="app_name">Smart Island Pro</string>
+    <string name="notification_listener_label">إشعارات Smart Island Pro</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">الجزيرة</string>
+    <string name="nav_sports">الكرة</string>
+    <string name="nav_weather">الطقس</string>
+    <string name="nav_notifications">الإشعارات</string>
+    <string name="nav_setup">الإعدادات</string>
+
+    <!-- Header & Overlay Controls -->
+    <string name="tablet_subtitle">جزيرة تفاعلية ومركز تحكم ذكي</string>
+    <string name="overlay_active">الطبقة مفعلة</string>
+    <string name="overlay_inactive">الطبقة متوقفة</string>
+    <string name="start_overlay">تشغيل الجزيرة العائمة</string>
+    <string name="stop_overlay">إيقاف الجزيرة العائمة</string>
+    <string name="grant_overlay_first">منح إذن الظهور فوق التطبيقات</string>
+    <string name="tap_to_expand">اضغط للتوسيع • اضغط مطولاً للتبديل</string>
+    <string name="island_live_preview">معاينة الجزيرة الحية</string>
+    <string name="island_idle_status">جاهز • مراقبة البيانات الحية</string>
+    <string name="cycle_capsule">الوضع التالي</string>
+    <string name="expand_island">توسيع</string>
+    <string name="collapse_island">تصغير</string>
+
+    <!-- Modes / Capsules -->
+    <string name="mode_idle">خامل</string>
+    <string name="mode_control">التحكم</string>
+    <string name="mode_music">موسيقى</string>
+    <string name="mode_football">كرة قدم</string>
+    <string name="mode_weather">الطقس</string>
+    <string name="mode_notification">تنبيهات</string>
+    <string name="mode_battery">البطارية</string>
+
+    <!-- Football Live Scores -->
+    <string name="football_title">نتائج كرة القدم المباشرة</string>
+    <string name="football_subtitle">مباريات ودوريات العالم لحظة بلحظة</string>
+    <string name="league_all">كل الدوريات</string>
+    <string name="league_ucl">دوري أبطال أوروبا</string>
+    <string name="league_epl">الدوري الإنجليزي</string>
+    <string name="league_laliga">الدوري الإسباني</string>
+    <string name="league_seriea">الدوري الإيطالي</string>
+    <string name="league_bundesliga">الدوري الألماني</string>
+    <string name="league_ligue1">الدوري الفرنسي</string>
+    <string name="league_spl">دوري روشن السعودي</string>
+    <string name="league_egy">أبطال أفريقيا</string>
+    <string name="status_live">مباشر</string>
+    <string name="status_ht">استراحة</string>
+    <string name="status_ft">انتهت</string>
+    <string name="status_scheduled">قادمة</string>
+    <string name="pin_to_island">تثبيت في الجزيرة</string>
+    <string name="pinned_to_island">مثبت</string>
+    <string name="football_empty">لا توجد مباريات في هذا الدوري حالياً.</string>
+    <string name="football_error">تعذر تحميل نتائج المباريات. تحقق من الاتصال وحاول مجدداً.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="refresh">تحديث</string>
+
+    <!-- Weather -->
+    <string name="weather_title">الطقس المباشر</string>
+    <string name="weather_subtitle">توقعات الطقس حسب الموقع وتحديثات كل ساعة</string>
+    <string name="use_gps_location">استخدام موقع الجهاز</string>
+    <string name="search_city_hint">ابحث عن مدينة (مثل القاهرة، الرياض، لندن)</string>
+    <string name="search">بحث</string>
+    <string name="hourly_forecast">تحديثات كل ساعة</string>
+    <string name="feels_like">المحسوسة %1$d°</string>
+    <string name="humidity_label">الرطوبة %1$d%%</string>
+    <string name="wind_label">الرياح %1$d كم/س</string>
+    <string name="weather_permission_needed">امنح إذن الموقع أو ابحث عن مدينة لعرض الطقس الحقيقي.</string>
+    <string name="weather_error">تعذر جلب بيانات الطقس. يرجى المحاولة مجدداً.</string>
+    <string name="weather_clear">سماء صافية</string>
+    <string name="weather_partly_cloudy">غائم جزئياً</string>
+    <string name="weather_cloudy">غائم</string>
+    <string name="weather_fog">ضباب</string>
+    <string name="weather_drizzle">رذاذ خفيف</string>
+    <string name="weather_rain">ممطر</string>
+    <string name="weather_snow">ثلوج</string>
+    <string name="weather_storm">عاصفة رعدية</string>
+
+    <!-- Notifications & Smart Messages -->
+    <string name="notifications_title">الرسائل الذكية</string>
+    <string name="notifications_subtitle">سلاسل المحادثات الحية، الرد السريع المباشر والمرسلون المميزون</string>
+    <string name="notif_whatsapp">واتساب</string>
+    <string name="notif_telegram">تيليجرام</string>
+    <string name="notif_messaging">الرسائل</string>
+    <string name="notif_x">إكس (X)</string>
+    <string name="notif_other">النظام والتطبيقات</string>
+    <string name="notif_listener_active">مستمع الإشعارات متصل</string>
+    <string name="notif_listener_inactive">مطلوب إذن الوصول للإشعارات</string>
+    <string name="notif_empty">لا توجد رسائل في هذا التصنيف. ستظهر رسائل واتساب وتيليجرام والرسائل القصيرة هنا مباشرة.</string>
+    <string name="open_app">فتح التطبيق</string>
+    <string name="dismiss">تجاهل</string>
+    <string name="clear_all">مسح الكل</string>
+    <string name="msg_unread_count_badge">%1$d غير مقروء</string>
+    <string name="msg_search_hint">ابحث عن المرسل أو التطبيق أو نص الرسالة…</string>
+    <string name="msg_filter_all">الكل</string>
+    <string name="msg_filter_unread">غير مقروء</string>
+    <string name="msg_filter_repliable">رد سريع</string>
+    <string name="msg_filter_pinned">المثبتة</string>
+    <string name="msg_pin_sender">تثبيت المرسل</string>
+    <string name="msg_unpin_sender">إلغاء التثبيت</string>
+    <string name="msg_pinned_badge">أولوية</string>
+    <string name="msg_group_badge">مجموعة</string>
+    <string name="msg_mark_read">تمت القراءة</string>
+    <string name="msg_reply_hint">اكتب رداً…</string>
+    <string name="msg_send_reply">إرسال</string>
+    <string name="msg_quick_reply_ok">حسناً</string>
+    <string name="msg_quick_reply_omw">في الطريق</string>
+    <string name="msg_quick_reply_later">لاحقاً</string>
+    <string name="msg_reply_sent">تم إرسال الرد عبر إشعار أندرويد</string>
+    <string name="msg_reply_failed">فشل إرسال الرد: %1$s</string>
+    <string name="msg_reply_unsupported">هذا التطبيق لا يوفر إجراء الرد المباشر في الإشعارات.</string>
+    <string name="msg_mark_read_done">تم تحديد الرسالة كمقروءة</string>
+    <string name="msg_you_sender">أنت</string>
+    <string name="msg_open_hub">كل الرسائل</string>
+
+    <!-- Music -->
+    <string name="music_title">مشغل الموسيقى</string>
+    <string name="music_subtitle">التحكم المباشر بالتشغيل وشريط التقدم</string>
+    <string name="music_no_media">لا يوجد تشغيل وسائط نشط حالياً</string>
+    <string name="music_grant_listener">فعّل إذن الوصول للإشعارات للتحكم في Spotify و YouTube Music وغيرها.</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="previous_track">السابق</string>
+    <string name="next_track">التالي</string>
+
+    <!-- Battery -->
+    <string name="battery_title">حالة البطارية</string>
+    <string name="battery_charging">جاري الشحن</string>
+    <string name="battery_discharging">على البطارية</string>
+    <string name="battery_full">مكتمل الشحن</string>
+    <string name="battery_low_alert">تحذير انخفاض البطارية</string>
+    <string name="battery_low_desc">انخفضت نسبة البطارية إلى %1$d%%. يرجى توصيل الشاحن.</string>
+    <string name="battery_temp_voltage">%1$.1f°C • %2$d mV</string>
+
+    <!-- Setup & Permissions -->
+    <string name="setup_title">الإعداد والأذونات</string>
+    <string name="setup_subtitle">الأذونات المطلوبة لتشغيل Smart Island Pro</string>
+    <string name="perm_overlay_title">الظهور فوق التطبيقات الأخرى</string>
+    <string name="perm_overlay_desc">يعرض الكبسولة السوداء العائمة للجزيرة التفاعلية فوق جميع تطبيقات التابلت.</string>
+    <string name="perm_notif_listener_title">الوصول إلى الإشعارات</string>
+    <string name="perm_notif_listener_desc">يلتقط تنبيهات واتساب وتيليجرام و X وجلسات الموسيقى النشطة مباشرة.</string>
+    <string name="perm_location_title">إذن الموقع</string>
+    <string name="perm_location_desc">يحدد المدينة تلقائياً لجلب تحديثات الطقس كل ساعة.</string>
+    <string name="perm_post_notif_title">إشعارات النظام</string>
+    <string name="perm_post_notif_desc">يحافظ على استقرار الخدمة العائمة ويرسل تنبيهات البطارية.</string>
+    <string name="status_granted">ممنوح</string>
+    <string name="status_required">مطلوب تفعيل</string>
+    <string name="grant_now">تفعيل</string>
+    <string name="open_settings">فتح الإعدادات</string>
+
+    <!-- Customization & Language -->
+    <string name="customization_title">مظهر الجزيرة واللغة</string>
+    <string name="language_label">لغة التطبيق</string>
+    <string name="lang_english">English</string>
+    <string name="lang_english_badge">English (نشط)</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="island_width_label">عرض الكبسولة</string>
+    <string name="island_top_offset_label">الهامش العلوي</string>
+    <string name="island_clock_offset_label">المسافة بجانب الساعة</string>
+    <string name="island_overlay_rules_hint">تظهر دائمًا في منتصف أعلى الشاشة بتصميم زجاجي شفاف مثل الماء تمامًا مثل الآيفون.</string>
+    <string name="island_shape_label">شكل الجزيرة</string>
+    <string name="shape_water_drop">قطرة ماء</string>
+    <string name="shape_squircle">مربع ناعم</string>
+    <string name="shape_top_notch">نوتش علوي</string>
+    <string name="shape_aurora_ring">إطار متوهج</string>
+    <string name="charging_emoji_label">إيموجي الشحن المتحرك</string>
+    <string name="charging_emoji_auto">تلقائي</string>
+    <string name="charging_emoji_off">بدون</string>
+    <string name="low_battery_threshold_label">حد تنبيه البطارية المنخفضة (%1$d%%)</string>
+    <string name="filter_whatsapp">إظهار واتساب في الجزيرة</string>
+    <string name="filter_telegram">إظهار تيليجرام في الجزيرة</string>
+    <string name="filter_messaging">إظهار تطبيقات الرسائل والـ SMS في الجزيرة</string>
+    <string name="filter_x">إظهار X في الجزيرة</string>
+    <string name="setup_guide_title">دليل الإعداد السريع</string>
+    <string name="setup_guide_steps">1. امنح إذن الظهور فوق التطبيقات لعرض الجزيرة العائمة.\n2. فعّل الوصول إلى الإشعارات لعرض الرسائل الذكية مع الرد المباشر والتحكم بالموسيقى.\n3. اسمح بالموقع (أو ابحث عن مدينة) لعرض الطقس الحي ومواقيت الصلاة.\n4. اضغط تشغيل الجزيرة العائمة لتفعيل الكبسولة العلوية الدائمة.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="fgs_channel_name">طبقة الجزيرة الذكية</string>
+    <string name="fgs_channel_desc">يحافظ على استمرار عمل الجزيرة التفاعلية العائمة</string>
+    <string name="fgs_notif_title">Smart Island Pro يعمل الآن</string>
+    <string name="fgs_notif_text">اضغط لضبط عناصر الجزيرة والتنبيهات المباشرة</string>
+    <string name="low_battery_channel_name">تنبيهات البطارية</string>
+
+    <!-- Navigation Additions -->
+    <string name="nav_tools">الأدوات</string>
+    <string name="nav_ai">المساعد الذكي</string>
+
+    <!-- Smart Football Center Additions -->
+    <string name="football_tab_live">مباشر واليوم</string>
+    <string name="football_tab_upcoming">المباريات القادمة</string>
+    <string name="league_europa">الدوري الأوروبي</string>
+    <string name="league_world">دولي / منتخبات</string>
+    <string name="match_events_title">أحداث المباراة والأهداف</string>
+    <string name="no_match_events">لا توجد أحداث مسجلة للمباراة حتى الآن.</string>
+    <string name="goal_alert_title">هدف! %1$s %2$d - %3$d %4$s</string>
+    <string name="view_events">الأحداث</string>
+
+    <!-- Dynamic Island Modes Additions -->
+    <string name="mode_stopwatch">ساعة الإيقاف</string>
+    <string name="mode_timer">المؤقت</string>
+    <string name="mode_reminder">تذكير</string>
+
+    <!-- Quick Tools Center -->
+    <string name="tools_title">مركز الأدوات السريعة</string>
+    <string name="tools_subtitle">الساعة الرقمية، ساعة الإيقاف، المؤقت، مؤقت النوم، التذكيرات والجدول</string>
+    <string name="tool_clock">الساعة الرقمية</string>
+    <string name="tool_stopwatch">ساعة الإيقاف</string>
+    <string name="tool_timer">مؤقت العد التنازلي</string>
+    <string name="tool_sleep_timer">مؤقت النوم</string>
+    <string name="tool_reminders">التذكيرات</string>
+    <string name="tool_events">الأحداث القادمة</string>
+    <string name="start">ابدأ</string>
+    <string name="resume">استئناف</string>
+    <string name="reset">إعادة ضبط</string>
+    <string name="lap">دورة</string>
+    <string name="set_duration">تحديد المدة</string>
+    <string name="minutes_short">%1$d د</string>
+    <string name="seconds_short">%1$d ث</string>
+    <string name="timer_finished">انتهى المؤقت</string>
+    <string name="sleep_timer_desc">يوقف تشغيل الوسائط تلقائياً عند انتهاء الوقت.</string>
+    <string name="sleep_timer_finished">انتهى مؤقت النوم • تم إيقاف الوسائط</string>
+    <string name="add_reminder">إضافة تذكير</string>
+    <string name="reminder_title_hint">عنوان التذكير</string>
+    <string name="reminder_in_minutes">بعد %1$d دقيقة</string>
+    <string name="reminder_alert_channel">التذكيرات والمؤقتات</string>
+    <string name="no_reminders">لا توجد تذكيرات مجدولة بعد.</string>
+    <string name="add_event">إضافة حدث</string>
+    <string name="event_title_hint">عنوان الحدث</string>
+    <string name="event_time_hint">الوقت / التاريخ</string>
+    <string name="no_events">لا توجد أحداث قادمة بعد.</string>
+
+    <!-- AI Smart Assistant -->
+    <string name="ai_title">المساعد الذكي AI</string>
+    <string name="ai_subtitle">مدعوم بـ Gemini • مباريات الكرة، الطقس والإشعارات الحية</string>
+    <string name="ai_input_hint">اسأل المساعد الذكي بالعربية أو الإنجليزية…</string>
+    <string name="ai_send">إرسال</string>
+    <string name="ai_voice_input">إدخال صوتي</string>
+    <string name="ai_thinking">جاري تحليل البيانات الحية…</string>
+    <string name="ai_clear_chat">محادثة جديدة</string>
+    <string name="ai_welcome">مرحباً! يمكنني تلخيص إشعاراتك (عند السماح)، ومتابعة نتائج كرة القدم والمباريات، وتقديم تحديثات الطقس الحية بالعربية والإنجليزية.</string>
+    <string name="ai_prompt_notif">لخص إشعاراتي</string>
+    <string name="ai_prompt_football">ما هي نتائج المباريات الآن؟</string>
+    <string name="ai_prompt_weather">كيف الطقس اليوم؟</string>
+    <string name="ai_prompt_ar">مباريات اليوم والطقس</string>
+    <string name="ai_voice_unavailable">الإدخال الصوتي غير مدعوم على هذا الجهاز.</string>
+    <string name="ai_notif_perm_hint">إذن الإشعارات متوقف — فعّله في الإعدادات لتلخيص تنبيهات واتساب وتيليجرام و X.</string>
+
+    <!-- Smart Call Center -->
+    <string name="nav_calls">المكالمات</string>
+    <string name="mode_call">المكالمات</string>
+    <string name="calls_title">مركز المكالمات الذكي</string>
+    <string name="calls_subtitle">مكالمات النظام، واتساب، تيليجرام، Meet و Zoom وكل التطبيقات</string>
+    <string name="call_status_idle">جاهز • مراقبة جميع تطبيقات المكالمات</string>
+    <string name="call_status_incoming">مكالمة واردة</string>
+    <string name="call_status_ongoing">مكالمة جارية</string>
+    <string name="call_status_missed">مكالمة فائتة</string>
+    <string name="call_unknown_caller">متصل غير معروف</string>
+    <string name="call_number_unavailable">الرقم مخفي من النظام</string>
+    <string name="call_open_phone_app">فتح تطبيق الهاتف</string>
+    <string name="call_return_to_call">العودة للمكالمة الجارية</string>
+    <string name="call_dial_back">اتصال</string>
+    <string name="call_duration_label">مدة المكالمة</string>
+    <string name="call_missed_section">المكالمات الفائتة</string>
+    <string name="call_missed_empty">لا توجد مكالمات فائتة مسجلة حالياً.</string>
+    <string name="call_clear_missed">مسح الفائتة</string>
+    <string name="perm_phone_state_title">إذن حالة الهاتف</string>
+    <string name="perm_phone_state_desc">يكتشف المكالمات الواردة والجارية عبر واجهات Telecom دون تسجيل أو الوصول لصوت المكالمة.</string>
+    <string name="call_privacy_title">الخصوصية وأمان النظام</string>
+    <string name="call_privacy_desc">لا يسجل Smart Island Pro المكالمات ولا يصل لصوتها ولا يتدخل في مكالمات الطوارئ أو تطبيق الهاتف.</string>
+    <string name="call_source_system">الهاتف</string>
+    <string name="call_phone_unavailable">لم يتم العثور على تطبيق الهاتف.</string>
+    <string name="call_all_apps_badge">يدعم جميع تطبيقات الاتصال</string>
+    <string name="call_all_apps_list">الهاتف • واتساب • تيليجرام • ماسنجر • Meet • Zoom • Teams • Discord • Viber</string>
+    <string name="call_open_source_app">فتح %1$s</string>
+    <string name="call_action_answer">رد</string>
+    <string name="call_action_decline">رفض</string>
+    <string name="call_action_end">إنهاء</string>
+    <string name="call_action_mute">كتم</string>
+    <string name="call_action_unmute">إلغاء الكتم</string>
+    <string name="call_action_speaker">مكبر الصوت</string>
+    <string name="call_action_speaker_off">السماعة</string>
+    <string name="call_badge_muted">مكتوم</string>
+    <string name="call_badge_speaker">مكبر</string>
+    <string name="call_restriction_answer_perm">امنح إذن الرد على المكالمات للتحكم المباشر بالرد والإنهاء.</string>
+    <string name="call_restriction_default_dialer">يتطلب نظام أندرويد تعيين التطبيق كهاتف افتراضي للتحكم المباشر في الميكروفون ومكبر الصوت وإنهاء مكالمات الشريحة.</string>
+    <string name="call_restriction_unsupported">يدير تطبيق الاتصال هذا أزراره داخلياً. اضغط فتح التطبيق للانتقال إليه.</string>
+    <string name="call_restriction_failed">رفض النظام تنفيذ الإجراء (%1$s).</string>
+    <string name="call_action_grant_perm">منح الإذن</string>
+    <string name="call_action_set_dialer">تعيين كهاتف افتراضي</string>
+    <string name="perm_answer_calls_title">إذن الرد على المكالمات</string>
+    <string name="perm_answer_calls_desc">يسمح للجزيرة الذكية بالرد على مكالمات النظام المدعومة أو إنهائها مباشرة.</string>
+    <string name="perm_default_dialer_title">تطبيق الهاتف الافتراضي (اختياري)</string>
+    <string name="perm_default_dialer_desc">يفعّل التحكم الكامل عبر InCallService لكتم الميكروفون ومكبر الصوت وإنهاء المكالمة دون تسجيل أي صوت.</string>
+    <string name="perm_default_dialer_unavailable">دور الهاتف الافتراضي غير متاح على هذا الجهاز.</string>
+    <string name="call_island_controls_hint">تظهر أزرار الرد والرفض والإنهاء وكتم الميكروفون ومكبر الصوت داخل كبسولة الجزيرة الذكية مباشرة أثناء المكالمات.</string>
+
+    <!-- Control Center -->
+    <string name="nav_control_center">التحكم</string>
+    <string name="control_center_title">مركز التحكم</string>
+    <string name="control_center_subtitle">اختصارات سريعة ومؤشرات حية ولوحات إعدادات أندرويد</string>
+    <string name="open_control_center">مركز التحكم</string>
+    <string name="theme_label">المظهر</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="cc_edit_layout">تخصيص</string>
+    <string name="cc_done_editing">تم</string>
+    <string name="cc_reset_layout">إعادة الترتيب</string>
+    <string name="cc_hidden_controls">العناصر المخفية (اضغط + للإظهار)</string>
+    <string name="cc_move_earlier">تقديم</string>
+    <string name="cc_move_later">تأخير</string>
+    <string name="cc_hide_tile">إخفاء</string>
+    <string name="cc_show_tile">إظهار</string>
+
+    <!-- Control Tiles & Status -->
+    <string name="cc_wifi">واي فاي</string>
+    <string name="cc_bluetooth">بلوتوث</string>
+    <string name="cc_airplane">وضع الطيران</string>
+    <string name="cc_dnd">عدم الإزعاج</string>
+    <string name="cc_silent">الوضع الصامت</string>
+    <string name="cc_vibrate">اهتزاز</string>
+    <string name="cc_ring_normal">الرنين مفعل</string>
+    <string name="cc_brightness">السطوع</string>
+    <string name="cc_auto_brightness">تلقائي</string>
+    <string name="cc_volume">مستوى الصوت</string>
+    <string name="cc_volume_panel">لوحة الصوت</string>
+    <string name="cc_flashlight">الكشاف</string>
+    <string name="cc_battery_saver">توفير البطارية</string>
+    <string name="cc_rotation">تدوير تلقائي</string>
+    <string name="cc_rotation_locked">قفل الوضع</string>
+    <string name="cc_screen_record">تسجيل الشاشة</string>
+    <string name="cc_device_settings">الإعدادات</string>
+    <string name="cc_state_on">مفعل</string>
+    <string name="cc_state_off">متوقف</string>
+    <string name="cc_state_connected">متصل</string>
+    <string name="cc_state_unavailable">غير متوفر</string>
+    <string name="cc_opens_panel">لوحة النظام</string>
+    <string name="cc_direct_control">تحكم مباشر</string>
+    <string name="cc_needs_write_settings">اسمح بتعديل إعدادات النظام للتحكم المباشر في السطوع والتدوير</string>
+    <string name="cc_needs_dnd_access">اسمح بالوصول لعدم الإزعاج للتحكم المباشر في الصامت وعدم الإزعاج</string>
+    <string name="cc_screen_record_hint">تم فتح إعدادات العرض والبث. لتسجيل الشاشة، اسحب شريط الإشعارات مرتين واضغط تسجيل الشاشة.</string>
+    <string name="cc_torch_busy">الكشاف مستخدم حالياً أو غير متاح.</string>
+    <string name="cc_torch_no_hardware">لا يوجد فلاش كاميرا خلفي في هذا الجهاز.</string>
+    <string name="cc_now_playing">تشغيل الوسائط</string>
+
+    <!-- Favorite Football Teams -->
+    <string name="football_tab_favorites">فرقي المفضلة</string>
+    <string name="football_manage_favorites">إدارة الفرق</string>
+    <string name="football_add_favorite_teams">اختيار الفرق المفضلة</string>
+    <string name="football_favorites_empty_title">لم تختر فرقاً مفضلة بعد</string>
+    <string name="football_favorites_empty_desc">أضف أنديتك أو منتخباتك المفضلة لمتابعة نتائجها فقط مع تنبيهات الأهداف الفورية والمباريات القادمة.</string>
+    <string name="football_favorites_no_matches">لا توجد مباريات حية أو قادمة حالياً لفرقك المفضلة المختارة.</string>
+    <string name="football_favorites_only_badge">الفرق المختارة فقط</string>
+    <string name="football_search_team_hint">ابحث عن فريق (مثل Real Madrid, Al Ahly, Arsenal)</string>
+    <string name="football_loading_teams">جاري تحميل الفرق من الدوريات العالمية…</string>
+    <string name="football_added">مفضل</string>
+    <string name="football_add_team">إضافة</string>
+    <string name="football_remove_team">إزالة</string>
+    <string name="goal_scorer_format">%1$s • %2$s</string>
+    <string name="goal_minute_format">هدف %1$s</string>
+    <string name="goal_unlisted_scorer">هدف مسجل</string>
+    <string name="football_all_teams">كل الفرق</string>
+    <string name="football_loading">جاري تحميل المباريات المباشرة…</string>
+    <string name="football_favorites_no_live">لا توجد مباريات حية أو اليوم لفرقك المفضلة.</string>
+    <string name="football_favorites_no_upcoming">لا توجد مباريات قادمة لفرقك المفضلة خلال الـ 6 أيام القادمة.</string>
+    <string name="football_favorites_upcoming_available">توجد %1$d مباراة قادمة لفرقك المفضلة</string>
+    <string name="football_view_upcoming">عرض القادمة</string>
+    <string name="football_view_all_teams">عرض كل الفرق</string>
+    <string name="football_updating">جاري تحديث المباريات…</string>
+    <string name="football_show_all_favorites">عرض الكل (%1$d)</string>
+    <string name="football_show_less">عرض أقل</string>
+    <string name="football_showing_count">عرض %1$d من %2$d</string>
+    <string name="football_load_more">تحميل المزيد</string>
+
+    <!-- Gaming Hub Pro -->
+    <string name="nav_gaming">الألعاب</string>
+    <string name="mode_gaming">الألعاب</string>
+    <string name="gaming_title">مركز الألعاب برو</string>
+    <string name="gaming_subtitle">مؤشرات الأداء الحية، مؤقت الجلسة، أدوات التركيز واختصارات النظام</string>
+    <string name="gaming_mode_on">وضع الألعاب نشط</string>
+    <string name="gaming_mode_off">وضع الألعاب جاهز</string>
+    <string name="gaming_mode_toggle_start">تفعيل وضع الألعاب</string>
+    <string name="gaming_mode_toggle_stop">إنهاء وضع الألعاب</string>
+    <string name="gaming_timer_label">مؤقت الجلسة</string>
+    <string name="gaming_battery_label">البطارية</string>
+    <string name="gaming_ping_label">الشبكة والبينج</string>
+    <string name="gaming_ping_unavailable">البينج غير متاح</string>
+    <string name="gaming_fps_label">الشاشة / FPS الجزيرة</string>
+    <string name="gaming_fps_overlay_format">%1$d FPS (HUD) • %2$d Hz</string>
+    <string name="gaming_fps_display_only">%1$d Hz الشاشة</string>
+    <string name="gaming_fps_unsupported">أندرويد يحجب FPS التطبيقات الخارجية؛ عداد HUD يقيس طبقة الجزيرة فقط.</string>
+    <string name="gaming_dnd_shortcut">عدم الإزعاج</string>
+    <string name="gaming_auto_dnd_label">عدم الإزعاج التلقائي في وضع الألعاب</string>
+    <string name="gaming_auto_dnd_desc">يفعّل عدم الإزعاج تلقائياً عند تشغيل وضع الألعاب (يتطلب إذن عدم الإزعاج).</string>
+    <string name="gaming_keep_screen_on_label">إبقاء الشاشة مضاءة أثناء اللعب</string>
+    <string name="gaming_keep_screen_on_desc">يمنع إطفاء الشاشة أثناء تفعيل مركز الألعاب أو وضع الألعاب.</string>
+    <string name="gaming_hud_fps_label">عداد FPS لطبقة الجزيرة (HUD)</string>
+    <string name="gaming_hud_fps_desc">يقيس معدل الإطارات الفعلي لواجهة الجزيرة عبر Choreographer.</string>
+    <string name="gaming_break_reminder_label">تنبيه الاستراحة</string>
+    <string name="gaming_break_off">متوقف</string>
+    <string name="gaming_break_mins">%1$dد</string>
+    <string name="gaming_break_alert_body">وصلت جلسة اللعب إلى %1$d دقيقة — حان وقت استراحة قصيرة للعينين.</string>
+    <string name="gaming_break_due_badge">حان وقت الاستراحة</string>
+    <string name="gaming_save_session">حفظ وإعادة ضبط</string>
+    <string name="gaming_laps_label">دورات الجلسة</string>
+    <string name="gaming_net_wifi">واي فاي</string>
+    <string name="gaming_net_cellular">بيانات الخلوي</string>
+    <string name="gaming_net_ethernet">إيثرنت</string>
+    <string name="gaming_net_other">متصل</string>
+    <string name="gaming_net_none">غير متصل</string>
+    <string name="gaming_net_validated">متحقق منه</string>
+    <string name="gaming_net_metered">محدود</string>
+    <string name="gaming_net_link_format">تنزيل %1$d / رفع %2$d Mbps</string>
+    <string name="gaming_wifi_signal_format">%1$d dBm • %2$d Mbps</string>
+    <string name="gaming_thermal_ram_label">الحرارة والذاكرة</string>
+    <string name="gaming_thermal_none">طبيعية</string>
+    <string name="gaming_thermal_light">دافئة</string>
+    <string name="gaming_thermal_moderate">حمل متوسط</string>
+    <string name="gaming_thermal_severe">ساخنة (تقييد أداء)</string>
+    <string name="gaming_thermal_critical">حرارة حرجة</string>
+    <string name="gaming_thermal_unsupported">حساس الحرارة غير متاح</string>
+    <string name="gaming_ram_format">%1$d / %2$d MB • %3$d أنوية</string>
+    <string name="gaming_headroom_format">الهامش الحراري %.0f%%</string>
+    <string name="gaming_tools_shortcuts_title">أدوات التركيز واختصارات النظام</string>
+    <string name="gaming_shortcut_volume">الصوت</string>
+    <string name="gaming_shortcut_wifi">واي فاي</string>
+    <string name="gaming_shortcut_display">الشاشة</string>
+    <string name="gaming_shortcut_battery">البطارية</string>
+    <string name="gaming_shortcut_dnd_policy">إعدادات DND</string>
+    <string name="gaming_stats_title">إحصائيات الجلسات</string>
+    <string name="gaming_stats_sessions">الجلسات</string>
+    <string name="gaming_stats_total_time">إجمالي الوقت</string>
+    <string name="gaming_stats_longest">أطول جلسة</string>
+    <string name="gaming_stats_clear">مسح</string>
+    <string name="gaming_stats_empty">لا توجد جلسات مسجلة بعد. يتم حفظ أي جلسة تبلغ 5 ثوانٍ أو أكثر تلقائياً عند الحفظ أو الإنهاء.</string>
+    <string name="gaming_session_meta_ping">متوسط %1$d ms</string>
+    <string name="gaming_session_meta_temp">أعلى %.1f°C</string>
+    <string name="gaming_open_center">مركز الألعاب</string>
+    <string name="gaming_mode_standard">قياسي</string>
+    <string name="gaming_mode_performance">أداء عالٍ</string>
+    <string name="gaming_mode_battery">توفير البطارية</string>
+    <string name="gaming_mode_unsupported">قياسي</string>
+
+    <!-- Islamic Prayer Times Center -->
+    <string name="nav_prayer">الصلاة</string>
+    <string name="mode_prayer">الصلاة</string>
+    <string name="prayer_channel_name">مواقيت الصلاة والتنبيهات</string>
+    <string name="prayer_title">مركز مواقيت الصلاة</string>
+    <string name="prayer_subtitle">مواقيت الصلاة الدقيقة، التقويم الهجري وبوصلة القبلة</string>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_next_label">الصلاة القادمة</string>
+    <string name="prayer_in_countdown">متبقي %1$s</string>
+    <string name="prayer_all_five_title">الصلوات الخمس اليومية</string>
+    <string name="prayer_hijri_suffix">هـ</string>
+    <string name="prayer_open_center">مواقيت الصلاة</string>
+    <string name="prayer_detect_location">تحديد الموقع</string>
+    <string name="prayer_location_needed">اسمح بإذن الموقع أو اختر مدينة لحساب مواقيت الصلاة المحلية واتجاه القبلة بدقة.</string>
+    <string name="prayer_loading">جاري حساب مواقيت الصلاة الدقيقة…</string>
+    <string name="prayer_qibla_title">بوصلة اتجاه القبلة</string>
+    <string name="prayer_qibla_bearing">اتجاه القبلة: %1$d° من الشمال</string>
+    <string name="prayer_qibla_facing">تواجه القبلة الآن</string>
+    <string name="prayer_qibla_turn_right">استدر يميناً %1$d°</string>
+    <string name="prayer_qibla_turn_left">استدر يساراً %1$d°</string>
+    <string name="prayer_qibla_no_sensor">مستشعر البوصلة غير متاح في هذا الجهاز. زاوية القبلة: %1$d°.</string>
+    <string name="prayer_qibla_calibrate">حرّك الجهاز على شكل رقم 8 لمعايرة البوصلة.</string>
+    <string name="prayer_method_title">طريقة الحساب</string>
+    <string name="prayer_method_makkah">أم القرى - مكة المكرمة</string>
+    <string name="prayer_method_egypt">الهيئة المصرية العامة للمساحة</string>
+    <string name="prayer_method_mwl">رابطة العالم الإسلامي</string>
+    <string name="prayer_method_isna">أمريكا الشمالية (ISNA)</string>
+    <string name="prayer_method_karachi">جامعة كراتشي</string>
+    <string name="prayer_method_dubai">دبي / الإمارات</string>
+    <string name="prayer_method_qatar">قطر</string>
+    <string name="prayer_method_kuwait">الكويت</string>
+    <string name="prayer_method_turkey">رئاسة الشؤون الدينية التركية</string>
+    <string name="prayer_method_moonsighting">لجنة تحري الهلال</string>
+    <string name="prayer_notif_settings_title">إعدادات تنبيهات الصلاة</string>
+    <string name="prayer_notify_at_time">التنبيه عند دخول وقت الصلاة</string>
+    <string name="prayer_notify_at_time_desc">يرسل إشعاراً وتنبيهاً في الجزيرة الذكية عند دخول وقت الأذان.</string>
+    <string name="prayer_notify_ten_before">تذكير قبل الصلاة بـ 10 دقائق</string>
+    <string name="prayer_notify_ten_before_desc">ينبّهك قبل موعد كل صلاة مفعّلة بعشر دقائق.</string>
+    <string name="prayer_per_prayer_toggle">اضغط على أيقونة الجرس لتخصيص تنبيه كل صلاة</string>
+    <string name="prayer_exact_alarm_title">يوصى بتفعيل التنبيهات الدقيقة</string>
+    <string name="prayer_exact_alarm_desc">اسمح بإذن المنبهات والتذكيرات لضمان وصول تنبيه الأذان في وقته الدقيق.</string>
+    <string name="prayer_now_notif_title">حان الآن موعد صلاة %1$s</string>
+    <string name="prayer_now_notif_body">دخل وقت صلاة %1$s (%2$s).</string>
+    <string name="prayer_pre_notif_title">متبقي 10 دقائق على صلاة %1$s</string>
+    <string name="prayer_pre_notif_body">اقترب موعد صلاة %1$s (%2$s).</string>
+    <string name="prayer_island_now_banner">حان وقت %1$s</string>
+    <string name="prayer_island_pre_banner">%1$s خلال 10د</string>
+
+    <!-- Dynamic Island Football Section -->
+    <string name="island_prev_match">المباراة السابقة</string>
+    <string name="island_next_match">المباراة التالية</string>
+    <string name="island_match_counter">%1$d/%2$d</string>
+    <string name="island_football_events">أحداث المباراة</string>
+    <string name="island_football_loading_events">جاري تحديث الأحداث المباشرة…</string>
+    <string name="island_football_no_events">لا توجد أحداث مسجلة بعد</string>
+    <string name="island_event_goal">هدف</string>
+    <string name="island_event_pen">ركلة جزاء</string>
+    <string name="island_event_og">هدف عكسي</string>
+    <string name="island_event_yellow">بطاقة صفراء</string>
+    <string name="island_event_red">بطاقة حمراء</string>
+    <string name="island_event_sub">تبديل</string>
+    <string name="island_favorites_picker">الفرق المفضلة</string>
+    <string name="island_favorites_done">تم</string>
+    <string name="island_favorites_hint">اختر فرقك المفضلة لإظهار مبارياتها أولاً</string>
+    <string name="island_goal_badge">هدف!</string>
+    <string name="island_favorite_badge">مفضل</string>
+
+    <!-- Islamic Fasting Reminder Center -->
+    <string name="nav_fasting">الصيام</string>
+    <string name="mode_fasting">الصيام</string>
+    <string name="fasting_title">مركز تذكير الصيام الإسلامي</string>
+    <string name="fasting_subtitle">التقويم الهجري لصيام السنة والفريضة، تنبيه السحور وسجل الإتمام</string>
+    <string name="fasting_open_center">مركز الصيام</string>
+    <string name="fasting_channel_name">تذكيرات الصيام</string>
+    <string name="fasting_channel_desc">تذكيرات الاستعداد المسائية وتنبيهات السحور قبل الفجر لأيام الصيام</string>
+    <string name="fasting_pick_sound_title">اختر نغمة تذكير الصيام</string>
+
+    <string name="fasting_badge_obligatory">واجب (فرض)</string>
+    <string name="fasting_badge_voluntary">تطوع (سنة)</string>
+    <string name="fasting_badge_prohibited">يحرم صيامه</string>
+    <string name="fasting_short_fard">فرض</string>
+    <string name="fasting_short_sunnah">سنة</string>
+
+    <string name="fasting_cat_mon_thu">صيام الاثنين والخميس</string>
+    <string name="fasting_cat_mon_thu_desc">سنة أسبوعية مستحبة لصيام يومي الاثنين والخميس.</string>
+    <string name="fasting_cat_white_days">الأيام البيض (13–15)</string>
+    <string name="fasting_cat_white_days_desc">الثالث عشر والرابع عشر والخامس عشر من كل شهر هجري (عدا 13 ذي الحجة).</string>
+    <string name="fasting_cat_arafah">صيام يوم عرفة (9 ذو الحجة)</string>
+    <string name="fasting_cat_arafah_desc">صيام نافلة عظيم الفضل لغير الحاج في التاسع من ذي الحجة.</string>
+    <string name="fasting_cat_ashura">تاسوعاء وعاشوراء (9–10 محرم)</string>
+    <string name="fasting_cat_ashura_desc">صيام مستحب في اليومين التاسع والعاشر من شهر محرم.</string>
+    <string name="fasting_cat_shawwal">ستة أيام من شوال</string>
+    <string name="fasting_cat_shawwal_desc">صيام ستة أيام تطوعاً في شهر شوال بعد عيد الفطر.</string>
+    <string name="fasting_cat_dhul_hijjah">أوائل ذي الحجة (1–8)</string>
+    <string name="fasting_cat_dhul_hijjah_desc">الأيام الفاضلة المستحب صيامها في العشر الأوائل قبل يوم النحر.</string>
+    <string name="fasting_cat_other">أيام تطوع مستحبة</string>
+    <string name="fasting_cat_other_desc">أيام محرم الحرم (1 و11) والنصف الأول من شعبان.</string>
+    <string name="fasting_cat_ramadan">صيام شهر رمضان (فرض)</string>
+    <string name="fasting_cat_ramadan_desc">صيام الفريضة اليومي خلال شهر رمضان المبارك.</string>
+
+    <string name="fasting_prohibited_eid">يحرم الصيام يوم عيد الفطر (1 شوال) ويوم عيد الأضحى (10 ذو الحجة).</string>
+    <string name="fasting_prohibited_tashreeq">يحرم الصيام في أيام التشريق (11 و12 و13 ذو الحجة).</string>
+
+    <string name="fasting_kind_evening_prep">تذكير الاستعداد المسائي</string>
+    <string name="fasting_kind_pre_fajr">تنبيه السحور قبل الفجر</string>
+
+    <string name="fasting_sound_default">الافتراضي</string>
+    <string name="fasting_sound_chime">رنين هادئ</string>
+    <string name="fasting_sound_bell">جرس لطيف</string>
+    <string name="fasting_sound_silent">صامت</string>
+    <string name="fasting_sound_custom">مخصص</string>
+
+    <string name="fasting_notif_prep_sun_wed_title">استعد لصيام الغد • %1$s</string>
+    <string name="fasting_notif_prep_title">تذكير صيام الغد • %1$s</string>
+    <string name="fasting_notif_prefajr_title">تنبيه السحور • قبل الفجر بـ %1$d دقيقة</string>
+    <string name="fasting_notif_prep_body">يبدأ %1$s (%2$s) عند فجر %3$s. انوِ الصيام الليلة.</string>
+    <string name="fasting_notif_prefajr_body">وقت السحور قبل الفجر لصيام %1$s (%2$s) • %3$s.</string>
+
+    <string name="fasting_island_prep_banner">استعد لغدٍ: %1$s</string>
+    <string name="fasting_island_prefajr_banner">السحور • %1$dد للفجر</string>
+    <string name="fasting_today_badge">صائم اليوم</string>
+    <string name="fasting_today_status_active">صيام اليوم</string>
+    <string name="fasting_countdown_label">المتبقي للصيام القادم</string>
+    <string name="fasting_next_recommended_title">يوم الصيام القادم الموصى به</string>
+    <string name="fasting_no_recommended_today">صيام السنة والفريضة</string>
+    <string name="fasting_iftar_time">الإفطار %1$s</string>
+    <string name="fasting_suhoor_fajr_time">الفجر %1$s</string>
+    <string name="fasting_completed_stats">%1$d يوم مسجل</string>
+    <string name="fasting_shawwal_progress">شوال %1$d/6</string>
+    <string name="fasting_mark_today">تسجيل اليوم</string>
+    <string name="fasting_completed_badge">مكتمل</string>
+
+    <string name="fasting_stat_month">هذا الشهر</string>
+    <string name="fasting_stat_total">إجمالي الصيام</string>
+    <string name="fasting_stat_shawwal">ست شوال</string>
+
+    <string name="fasting_calendar_title">التقويم الهجري للصيام</string>
+    <string name="fasting_calendar_today">اليوم</string>
+    <string name="fasting_moonsighting_label">ضبط رؤية الهلال المحلية</string>
+    <string name="fasting_moonsighting_desc">تعديل التاريخ الهجري من -2 إلى +2 يوم حسب الرؤية المحلية.</string>
+    <string name="fasting_offset_format">التعديل %1$s يوم</string>
+    <string name="fasting_legend_obligatory">فرض</string>
+    <string name="fasting_legend_voluntary">سنة</string>
+    <string name="fasting_legend_prohibited">منهي عنه</string>
+    <string name="fasting_legend_completed">مكتمل</string>
+    <string name="fasting_mark_completed">تحديد اليوم كمكتمل</string>
+    <string name="fasting_unmark_completed">مكتمل (اضغط للإلغاء)</string>
+    <string name="fasting_manual_tracking_note">لا يتم تسجيل أي يوم تلقائياً — يُحتسب فقط ما تؤكده بنفسك.</string>
+    <string name="fasting_selected_day_normal">يوم عادي • يمكنك تسجيله يدوياً إذا صمته تطوعاً.</string>
+
+    <string name="fasting_upcoming_title">أيام الصيام القادمة</string>
+    <string name="fasting_upcoming_empty">لا توجد أيام صيام مفعلة خلال الـ 45 يوماً القادمة.</string>
+
+    <string name="fasting_reminders_title">تخصيص كل تذكير</string>
+    <string name="fasting_evening_prep_toggle">تنبيه مساء الأحد والأربعاء والاستعداد</string>
+    <string name="fasting_evening_prep_toggle_desc">ينبهك مساء الأحد والأربعاء وليلة كل يوم صيام مفعل.</string>
+    <string name="fasting_pre_fajr_toggle">تنبيه السحور قبل الفجر</string>
+    <string name="fasting_pre_fajr_toggle_desc">يستخدم وقت الفجر المحلي تلقائياً عند توفره أو الوقت الاحتياطي أدناه.</string>
+
+    <string name="fasting_schedule_sound_title">أوقات التذكير والنغمة</string>
+    <string name="fasting_evening_prep_time_label">وقت التنبيه المسائي</string>
+    <string name="fasting_pre_fajr_offset_label">التنبيه قبل الفجر</string>
+    <string name="fasting_fallback_fajr_label">وقت الفجر الاحتياطي</string>
+    <string name="fasting_minutes_before">قبل %1$d د</string>
+    <string name="fasting_sound_label">صوت التنبيه</string>
+    <string name="fasting_pick_device_sound">اختيار من الجهاز</string>
+    <string name="fasting_preview_sound">تجربة</string>
+    <string name="fasting_stop_preview">إيقاف</string>
+    <string name="fasting_next_alarm_label">التنبيه القادم: %1$s</string>
+
+    <string name="fasting_weekday_sun">أحد</string>
+    <string name="fasting_weekday_mon">إثنين</string>
+    <string name="fasting_weekday_tue">ثلاثاء</string>
+    <string name="fasting_weekday_wed">أربعاء</string>
+    <string name="fasting_weekday_thu">خميس</string>
+    <string name="fasting_weekday_fri">جمعة</string>
+    <string name="fasting_weekday_sat">سبت</string>
+    <string name="fasting_saudi_calendar_label">المملكة العربية السعودية (أم القرى)</string>
+    <string name="fasting_standard_calendar_label">التقويم الهجري القياسي</string>
+    <string name="fasting_calendar_method_title">نظام التقويم الهجري</string>
+
+    <!-- Samsung Game Booster-Inspired Floating Gaming Panel -->
+    <string name="gaming_capture_channel_name">التقاط الشاشة</string>
+    <string name="gaming_screenshot_notif_text">جاري التقاط لقطة شاشة اللعب…</string>
+    <string name="gaming_recording_notif_text">جاري تسجيل الشاشة في Movies/SmartIsland</string>
+    <string name="gaming_stop_recording">إيقاف</string>
+    <string name="gaming_screenshot_saved">تم حفظ لقطة الشاشة في Pictures/SmartIsland</string>
+    <string name="gaming_recording_saved">تم حفظ التسجيل في Movies/SmartIsland</string>
+    <string name="gaming_capture_cancelled">تم إلغاء إذن التقاط الشاشة</string>
+    <string name="gaming_capture_failed">تعذر التقاط الشاشة على هذا الجهاز</string>
+    <string name="gaming_shortcut_not_installed">تطبيق %1$s غير مثبت على هذا الجهاز</string>
+
+    <string name="gaming_booster_title">معزز الألعاب</string>
+    <string name="gaming_booster_subtitle">لوحة عائمة فوق الألعاب</string>
+    <string name="gaming_cpu_label">المعالج</string>
+    <string name="gaming_gpu_label">الرسوميات</string>
+    <string name="gaming_ram_short_label">الذاكرة</string>
+    <string name="gaming_fps_short_label">الإطارات</string>
+    <string name="gaming_battery_short_label">البطارية</string>
+    <string name="gaming_ping_short_label">البينج</string>
+    <string name="gaming_metric_unavailable">غير متاح</string>
+    <string name="gaming_cores_short">%1$d أنوية</string>
+    <string name="gaming_battery_temp_compact">%1$d%% • %2$.1f°م</string>
+
+    <string name="gaming_modes_title">أوضاع الألعاب</string>
+    <string name="gaming_mode_balanced">متوازن</string>
+    <string name="gaming_mode_battery_saver">توفير الطاقة</string>
+
+    <string name="gaming_tools_grid_title">أدوات الألعاب</string>
+    <string name="gaming_tool_gaming_mode">وضع الألعاب</string>
+    <string name="gaming_tool_system_monitor">مراقب النظام</string>
+    <string name="gaming_tool_floating_menu">القائمة العائمة</string>
+    <string name="gaming_tool_touch_booster">معزز اللمس</string>
+    <string name="gaming_tool_touch_protection">حماية اللمس</string>
+    <string name="gaming_tool_screenshot">لقطة شاشة</string>
+    <string name="gaming_tool_screen_record">تسجيل الشاشة</string>
+    <string name="gaming_tool_prevent_accidental">منع اللمس</string>
+    <string name="gaming_tool_prevent_accidental_full">منع اللمسات العرضية</string>
+    <string name="gaming_tool_timer">مؤقت اللعب</string>
+    <string name="gaming_recording_active_fmt">تسجيل %1$s</string>
+
+    <string name="gaming_floating_handle_desc">فتح لوحة معزز الألعاب العائمة</string>
+    <string name="gaming_floating_collapse">تصغير اللوحة</string>
+    <string name="gaming_floating_open_hub">المركز</string>
+    <string name="gaming_floating_enable_label">القائمة العائمة لمعزز الألعاب</string>
+    <string name="gaming_floating_enable_desc">إظهار زر عائم داكن قابل للسحب فوق الألعاب أثناء عمل طبقة الجزيرة الذكية.</string>
+    <string name="gaming_floating_overlay_required">اسمح بالظهور فوق التطبيقات وشغّل الجزيرة الذكية للظهور فوق الألعاب.</string>
+    <string name="gaming_floating_start_overlay">تشغيل الطبقة العائمة</string>
+    <string name="gaming_floating_preview_btn">فتح اللوحة العائمة</string>
+
+    <string name="gaming_quick_shortcuts_title">اختصارات التطبيقات</string>
+    <string name="gaming_shortcuts_edit">تعديل</string>
+    <string name="gaming_shortcuts_done">تم</string>
+    <string name="gaming_shortcuts_settings">إعدادات</string>
+    <string name="gaming_shortcuts_add">إضافة</string>
+    <string name="gaming_shortcuts_reset">استعادة</string>
+    <string name="gaming_shortcuts_empty">لا توجد اختصارات. اضغط تعديل أو إضافة لاختيار تطبيقاتك المفضلة يدوياً.</string>
+    <string name="gaming_shortcut_name_hint">اسم التطبيق (مثل Discord)</string>
+    <string name="gaming_shortcut_pkg_hint">معرف الحزمة (مثل com.discord)</string>
+    <string name="gaming_shortcut_presets_label">اختصارات يدوية سريعة</string>
+    <string name="gaming_shortcut_save">إضافة اختصار</string>
+    <string name="gaming_shortcut_remove_desc">إزالة %1$s</string>
+
+    <string name="gaming_profiles_title">ملفات الألعاب</string>
+    <string name="gaming_profiles_desc">اكتب اسم أي لعبة يدوياً لحفظ وضع الأداء وعدم الإزعاج واللمس والشاشة لكل لعبة.</string>
+    <string name="gaming_profile_name_hint">اكتب اسم اللعبة…</string>
+    <string name="gaming_profile_save_btn">حفظ الملف</string>
+    <string name="gaming_profile_default">الملف الافتراضي</string>
+    <string name="gaming_profile_active_badge">الملف: %1$s</string>
+    <string name="gaming_profile_delete_desc">حذف ملف %1$s</string>
+    <string name="gaming_profiles_empty">لا توجد ملفات ألعاب مخصصة بعد. اكتب اسم اللعبة أعلاه لإنشاء ملف جديد.</string>
+
+    <string name="gaming_touch_shield_title">حماية اللمس مفعلة</string>
+    <string name="gaming_touch_shield_subtitle">تم قفل لمسات الشاشة لمنع الضغط العرضي مع استمرار اللعبة بالخلفية.</string>
+    <string name="gaming_touch_shield_unlock">إلغاء القفل</string>
+    <string name="gaming_touch_shield_unlock_btn">اسحب أو اضغط القفل للإلغاء</string>
+
+    <!-- Gaming Message Center & Active-Game Visibility -->
+    <string name="gaming_msg_center_title">مركز الرسائل</string>
+    <string name="gaming_msg_new_count">%1$d جديدة</string>
+    <string name="gaming_msg_expand_desc">تبديل مركز الرسائل</string>
+    <string name="gaming_msg_hide_previews">إخفاء محتوى الرسائل</string>
+    <string name="gaming_msg_show_previews">إظهار محتوى الرسائل</string>
+    <string name="gaming_msg_clear_all">مسح</string>
+    <string name="gaming_msg_clear_desc">مسح الرسائل</string>
+    <string name="gaming_msg_prev_desc">الرسالة السابقة</string>
+    <string name="gaming_msg_next_desc">الرسالة التالية</string>
+    <string name="gaming_msg_counter_fmt">%1$d/%2$d</string>
+    <string name="gaming_msg_group_count">%1$d رسائل</string>
+    <string name="gaming_msg_hidden_preview">تم إخفاء نص الرسالة للخصوصية</string>
+    <string name="gaming_msg_open_chat">فتح المحادثة</string>
+    <string name="gaming_msg_open_whatsapp">فتح واتساب</string>
+    <string name="gaming_msg_quick_reply">رد سريع</string>
+    <string name="gaming_msg_reply_hint">اكتب رداً سريعاً…</string>
+    <string name="gaming_msg_send_desc">إرسال الرد</string>
+    <string name="gaming_msg_mark_read_desc">تحديد كمقروءة</string>
+    <string name="gaming_msg_empty">لا توجد رسائل حديثة من واتساب أو تيليجرام أو ماسنجر أو إكس.</string>
+    <string name="gaming_msg_perm_title">يلزم إذن الوصول للإشعارات لعرض رسائل واتساب وتيليجرام وماسنجر وإكس هنا.</string>
+    <string name="gaming_msg_perm_btn">منح الإذن</string>
+    <string name="gaming_msg_open_unavailable">تعذر فتح %1$s.</string>
+    <string name="gaming_msg_app_whatsapp">واتساب</string>
+    <string name="gaming_msg_app_telegram">تيليجرام</string>
+    <string name="gaming_msg_app_messenger">ماسنجر</string>
+    <string name="gaming_msg_app_x">إكس</string>
+    <string name="gaming_leave_game_btn">إنهاء اللعبة</string>
+    <string name="gaming_start_game_btn">بدء اللعبة</string>
+    <string name="gaming_profile_pkg_hint">معرف الحزمة اختياري (مثل com.game.id)</string>
+    <string name="gaming_floating_active_only_hint">تظهر اللوحة العائمة فقط أثناء تفعيل ملف لعبة مخصص وتختفي عند الخروج من اللعبة.</string>
+    <string name="gaming_floating_status_visible">مفعّلة فوق اللعبة (%1$s)</string>
+    <string name="gaming_floating_status_standby">في الانتظار — مخفية حتى بدء لعبة مخصصة</string>
+</resources>
+
+
+

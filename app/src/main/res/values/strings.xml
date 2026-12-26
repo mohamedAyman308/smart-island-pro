@@ -1,0 +1,743 @@
+<resources>
+    <string name="app_name">Smart Island Pro</string>
+    <string name="notification_listener_label">Smart Island Pro Notifications</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Island Hub</string>
+    <string name="nav_sports">Football</string>
+    <string name="nav_weather">Weather</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_setup">Setup</string>
+
+    <!-- Header & Overlay Controls -->
+    <string name="tablet_subtitle">Dynamic Island &amp; Live Hub</string>
+    <string name="overlay_active">Overlay Active</string>
+    <string name="overlay_inactive">Overlay Paused</string>
+    <string name="start_overlay">Launch Island Overlay</string>
+    <string name="stop_overlay">Stop Island Overlay</string>
+    <string name="grant_overlay_first">Grant Overlay Permission</string>
+    <string name="tap_to_expand">Tap pill to expand • Hold to cycle</string>
+    <string name="island_live_preview">Live Island Stage</string>
+    <string name="island_idle_status">Ready • Monitoring Live Feeds</string>
+    <string name="cycle_capsule">Next Mode</string>
+    <string name="expand_island">Expand</string>
+    <string name="collapse_island">Collapse</string>
+
+    <!-- Modes / Capsules -->
+    <string name="mode_idle">Idle</string>
+    <string name="mode_control">Control</string>
+    <string name="mode_music">Music</string>
+    <string name="mode_football">Football</string>
+    <string name="mode_weather">Weather</string>
+    <string name="mode_notification">Alerts</string>
+    <string name="mode_battery">Battery</string>
+
+    <!-- Football Live Scores -->
+    <string name="football_title">Live Football Scores</string>
+    <string name="football_subtitle">Real-time worldwide matches &amp; leagues</string>
+    <string name="league_all">All Leagues</string>
+    <string name="league_ucl">Champions League</string>
+    <string name="league_epl">Premier League</string>
+    <string name="league_laliga">La Liga</string>
+    <string name="league_seriea">Serie A</string>
+    <string name="league_bundesliga">Bundesliga</string>
+    <string name="league_ligue1">Ligue 1</string>
+    <string name="league_spl">Saudi Pro League</string>
+    <string name="league_egy">CAF Champions</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_ht">HT</string>
+    <string name="status_ft">FT</string>
+    <string name="status_scheduled">UPCOMING</string>
+    <string name="pin_to_island">Pin to Island</string>
+    <string name="pinned_to_island">Pinned</string>
+    <string name="football_empty">No matches scheduled in this league right now.</string>
+    <string name="football_error">Unable to load live football feed. Check connection and retry.</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+
+    <!-- Weather -->
+    <string name="weather_title">Live Weather</string>
+    <string name="weather_subtitle">Location-based forecast &amp; hourly updates</string>
+    <string name="use_gps_location">Use Device Location</string>
+    <string name="search_city_hint">Search city (e.g. Cairo, London, Riyadh)</string>
+    <string name="search">Search</string>
+    <string name="hourly_forecast">Hourly Updates</string>
+    <string name="feels_like">Feels like %1$d°</string>
+    <string name="humidity_label">Humidity %1$d%%</string>
+    <string name="wind_label">Wind %1$d km/h</string>
+    <string name="weather_permission_needed">Grant location access or search a city for real-time weather.</string>
+    <string name="weather_error">Could not fetch weather data. Please try again.</string>
+    <string name="weather_clear">Clear Sky</string>
+    <string name="weather_partly_cloudy">Partly Cloudy</string>
+    <string name="weather_cloudy">Overcast</string>
+    <string name="weather_fog">Foggy</string>
+    <string name="weather_drizzle">Light Drizzle</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_storm">Thunderstorm</string>
+
+    <!-- Notifications & Smart Messages -->
+    <string name="notifications_title">Smart Messages</string>
+    <string name="notifications_subtitle">Live conversation threads, inline quick reply &amp; priority senders</string>
+    <string name="notif_whatsapp">WhatsApp</string>
+    <string name="notif_telegram">Telegram</string>
+    <string name="notif_messaging">Messages</string>
+    <string name="notif_x">X (Twitter)</string>
+    <string name="notif_other">System &amp; Apps</string>
+    <string name="notif_listener_active">Notification Listener Connected</string>
+    <string name="notif_listener_inactive">Notification Access Required</string>
+    <string name="notif_empty">No messages in this filter. Incoming WhatsApp, Telegram, SMS, and social alerts appear here live.</string>
+    <string name="open_app">Open App</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="clear_all">Clear All</string>
+    <string name="msg_unread_count_badge">%1$d unread</string>
+    <string name="msg_search_hint">Search sender, app, or message…</string>
+    <string name="msg_filter_all">All</string>
+    <string name="msg_filter_unread">Unread</string>
+    <string name="msg_filter_repliable">Quick Reply</string>
+    <string name="msg_filter_pinned">Pinned</string>
+    <string name="msg_pin_sender">Pin sender</string>
+    <string name="msg_unpin_sender">Unpin sender</string>
+    <string name="msg_pinned_badge">Priority</string>
+    <string name="msg_group_badge">Group</string>
+    <string name="msg_mark_read">Mark Read</string>
+    <string name="msg_reply_hint">Write a reply…</string>
+    <string name="msg_send_reply">Send</string>
+    <string name="msg_quick_reply_ok">OK</string>
+    <string name="msg_quick_reply_omw">On my way</string>
+    <string name="msg_quick_reply_later">Sounds good</string>
+    <string name="msg_reply_sent">Reply sent via Android notification action</string>
+    <string name="msg_reply_failed">Reply failed: %1$s</string>
+    <string name="msg_reply_unsupported">This app does not provide an inline reply action.</string>
+    <string name="msg_mark_read_done">Marked as read</string>
+    <string name="msg_you_sender">You</string>
+    <string name="msg_open_hub">All Messages</string>
+
+    <!-- Music -->
+    <string name="music_title">Media Controller</string>
+    <string name="music_subtitle">Live MediaSession playback &amp; progress</string>
+    <string name="music_no_media">No active media playback detected</string>
+    <string name="music_grant_listener">Enable Notification Access to control Spotify, YouTube Music, and system players.</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="previous_track">Previous</string>
+    <string name="next_track">Next</string>
+
+    <!-- Battery -->
+    <string name="battery_title">Battery Telemetry</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_discharging">On Battery</string>
+    <string name="battery_full">Fully Charged</string>
+    <string name="battery_low_alert">Low Battery Warning</string>
+    <string name="battery_low_desc">Battery level dropped to %1$d%%. Connect charger.</string>
+    <string name="battery_temp_voltage">%1$.1f°C • %2$d mV</string>
+
+    <!-- Setup & Permissions -->
+    <string name="setup_title">Setup &amp; Permissions</string>
+    <string name="setup_subtitle">Required permissions for Smart Island Pro</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Renders the floating black Dynamic Island pill above every app on your tablet.</string>
+    <string name="perm_notif_listener_title">Notification Access</string>
+    <string name="perm_notif_listener_desc">Captures WhatsApp, Telegram, X alerts and active media player sessions in real time.</string>
+    <string name="perm_location_title">Location Access</string>
+    <string name="perm_location_desc">Powers automatic city detection and live hourly weather updates.</string>
+    <string name="perm_post_notif_title">System Notifications</string>
+    <string name="perm_post_notif_desc">Keeps the overlay service reliable and sends low battery alerts.</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_required">Action Needed</string>
+    <string name="grant_now">Grant</string>
+    <string name="open_settings">Open Settings</string>
+
+    <!-- Customization & Language -->
+    <string name="customization_title">Island Appearance &amp; Language</string>
+    <string name="language_label">App Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_english_badge">English (Active)</string>
+    <string name="island_width_label">Pill Width Scale</string>
+    <string name="island_top_offset_label">Top Margin Offset</string>
+    <string name="island_clock_offset_label">Distance from Clock</string>
+    <string name="island_overlay_rules_hint">Always floats centered at the top edge in clear water-glass style, just like the iPhone Dynamic Island.</string>
+    <string name="island_shape_label">Island Shape Style</string>
+    <string name="shape_water_drop">Water Drop</string>
+    <string name="shape_squircle">Soft Square</string>
+    <string name="shape_top_notch">Top Notch</string>
+    <string name="shape_aurora_ring">Aurora Rim</string>
+    <string name="charging_emoji_label">Charging Companion Emoji</string>
+    <string name="charging_emoji_auto">Auto</string>
+    <string name="charging_emoji_off">Off</string>
+    <string name="low_battery_threshold_label">Low Battery Alert Threshold (%1$d%%)</string>
+    <string name="filter_whatsapp">Show WhatsApp in Island</string>
+    <string name="filter_telegram">Show Telegram in Island</string>
+    <string name="filter_messaging">Show SMS &amp; Messaging Apps in Island</string>
+    <string name="filter_x">Show X (Twitter) in Island</string>
+    <string name="setup_guide_title">Quick Setup Guide</string>
+    <string name="setup_guide_steps">1. Grant Display Over Other Apps to float the black pill across the top edge.\n2. Enable Notification Access for Smart Island Pro to display Smart Messages with inline reply and active Music sessions.\n3. Allow Location Access (or search a city) for live Open-Meteo hourly weather and Prayer Times.\n4. Tap Launch Island Overlay to activate the persistent top capsule.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="fgs_channel_name">Smart Island Overlay</string>
+    <string name="fgs_channel_desc">Keeps the Dynamic Island floating overlay active</string>
+    <string name="fgs_notif_title">Smart Island Pro Active</string>
+    <string name="fgs_notif_text">Tap to configure Dynamic Island controls and live feeds</string>
+    <string name="low_battery_channel_name">Battery Alerts</string>
+
+    <!-- Navigation Additions -->
+    <string name="nav_tools">Tools</string>
+    <string name="nav_ai">AI Chat</string>
+
+    <!-- Smart Football Center Additions -->
+    <string name="football_tab_live">Live &amp; Today</string>
+    <string name="football_tab_upcoming">Upcoming Fixtures</string>
+    <string name="league_europa">Europa League</string>
+    <string name="league_world">International</string>
+    <string name="match_events_title">Match Events &amp; Goals</string>
+    <string name="no_match_events">No match events recorded yet.</string>
+    <string name="goal_alert_title">GOAL! %1$s %2$d - %3$d %4$s</string>
+    <string name="view_events">Events</string>
+
+    <!-- Dynamic Island Modes Additions -->
+    <string name="mode_stopwatch">Stopwatch</string>
+    <string name="mode_timer">Timer</string>
+    <string name="mode_reminder">Reminder</string>
+
+    <!-- Quick Tools Center -->
+    <string name="tools_title">Quick Tools Center</string>
+    <string name="tools_subtitle">Live clock, stopwatch, timer, sleep timer, reminders &amp; schedules</string>
+    <string name="tool_clock">Digital Clock</string>
+    <string name="tool_stopwatch">Stopwatch</string>
+    <string name="tool_timer">Countdown Timer</string>
+    <string name="tool_sleep_timer">Sleep Timer</string>
+    <string name="tool_reminders">Reminders</string>
+    <string name="tool_events">Upcoming Events</string>
+    <string name="start">Start</string>
+    <string name="resume">Resume</string>
+    <string name="reset">Reset</string>
+    <string name="lap">Lap</string>
+    <string name="set_duration">Set Duration</string>
+    <string name="minutes_short">%1$d min</string>
+    <string name="seconds_short">%1$d sec</string>
+    <string name="timer_finished">Countdown Finished</string>
+    <string name="sleep_timer_desc">Pauses active media playback automatically when finished.</string>
+    <string name="sleep_timer_finished">Sleep Timer Complete • Media Paused</string>
+    <string name="add_reminder">Add Reminder</string>
+    <string name="reminder_title_hint">Reminder title (e.g. Call coach)</string>
+    <string name="reminder_in_minutes">In %1$d min</string>
+    <string name="reminder_alert_channel">Reminders &amp; Timers</string>
+    <string name="no_reminders">No reminders scheduled yet.</string>
+    <string name="add_event">Add Event</string>
+    <string name="event_title_hint">Event title (e.g. Champions League Night)</string>
+    <string name="event_time_hint">Time / Date (e.g. Today 21:00)</string>
+    <string name="no_events">No upcoming events added yet.</string>
+
+    <!-- AI Smart Assistant -->
+    <string name="ai_title">AI Smart Assistant</string>
+    <string name="ai_subtitle">Powered by Gemini • Live Football, Weather &amp; Notifications</string>
+    <string name="ai_input_hint">Ask Smart Assistant anything…</string>
+    <string name="ai_send">Send</string>
+    <string name="ai_voice_input">Voice input</string>
+    <string name="ai_thinking">Analyzing live data…</string>
+    <string name="ai_clear_chat">New Chat</string>
+    <string name="ai_welcome">Hello! I can summarize your notifications (when permitted), check live football scores &amp; fixtures, and give real-time weather updates in English.</string>
+    <string name="ai_prompt_notif">Summarize my notifications</string>
+    <string name="ai_prompt_football">Any live football scores?</string>
+    <string name="ai_prompt_weather">How is the weather today?</string>
+    <string name="ai_prompt_ar">Today\'s matches &amp; weather</string>
+    <string name="ai_voice_unavailable">Voice input is not supported on this device.</string>
+    <string name="ai_notif_perm_hint">Notification Access is off — grant it in Setup to let AI summarize WhatsApp, Telegram &amp; X alerts.</string>
+
+    <!-- Smart Call Center -->
+    <string name="nav_calls">Calls</string>
+    <string name="mode_call">Calls</string>
+    <string name="calls_title">Smart Call Center</string>
+    <string name="calls_subtitle">System Phone, WhatsApp, Telegram, Meet, Zoom &amp; all calling apps</string>
+    <string name="call_status_idle">Ready • Monitoring All Calling Apps</string>
+    <string name="call_status_incoming">Incoming Call</string>
+    <string name="call_status_ongoing">Ongoing Call</string>
+    <string name="call_status_missed">Missed Call</string>
+    <string name="call_unknown_caller">Unknown Caller</string>
+    <string name="call_number_unavailable">Phone number hidden by system</string>
+    <string name="call_open_phone_app">Open Phone App</string>
+    <string name="call_return_to_call">Return to Active Call</string>
+    <string name="call_dial_back">Dial</string>
+    <string name="call_duration_label">Call Duration</string>
+    <string name="call_missed_section">Missed Calls</string>
+    <string name="call_missed_empty">No missed calls recorded. Calls from Phone, WhatsApp, Telegram, Meet, and other calling apps appear here automatically.</string>
+    <string name="call_clear_missed">Clear Missed</string>
+    <string name="perm_phone_state_title">Phone State Access</string>
+    <string name="perm_phone_state_desc">Detects real-time incoming and ongoing call state via Android Telecom APIs without accessing call audio or call logs.</string>
+    <string name="call_privacy_title">Privacy &amp; System Safety</string>
+    <string name="call_privacy_desc">Smart Island Pro never records calls, never accesses call audio, and never interferes with the system Phone app or emergency calls.</string>
+    <string name="call_source_system">System Phone</string>
+    <string name="call_phone_unavailable">No Phone app found on this device.</string>
+    <string name="call_all_apps_badge">All Call Apps Supported</string>
+    <string name="call_all_apps_list">Phone • WhatsApp • Telegram • Messenger • Meet • Zoom • Teams • Discord • Viber • Signal</string>
+    <string name="call_open_source_app">Open %1$s</string>
+    <string name="call_action_answer">Answer</string>
+    <string name="call_action_decline">Decline</string>
+    <string name="call_action_end">End</string>
+    <string name="call_action_mute">Mute</string>
+    <string name="call_action_unmute">Unmute</string>
+    <string name="call_action_speaker">Speaker</string>
+    <string name="call_action_speaker_off">Earpiece</string>
+    <string name="call_badge_muted">Muted</string>
+    <string name="call_badge_speaker">Speaker</string>
+    <string name="call_restriction_answer_perm">Grant Answer Phone Calls permission for direct answer/end control.</string>
+    <string name="call_restriction_default_dialer">Android requires Default Phone App role for direct mic mute, speaker routing, or ending SIM calls.</string>
+    <string name="call_restriction_unsupported">This call app manages controls internally. Tap Open App to switch to it.</string>
+    <string name="call_restriction_failed">System rejected call action (%1$s).</string>
+    <string name="call_action_grant_perm">Grant Permission</string>
+    <string name="call_action_set_dialer">Set Default Phone</string>
+    <string name="perm_answer_calls_title">Answer Phone Calls Permission</string>
+    <string name="perm_answer_calls_desc">Allows Dynamic Island to answer or end supported incoming/ongoing Telecom calls directly.</string>
+    <string name="perm_default_dialer_title">Default Phone App Role (Optional)</string>
+    <string name="perm_default_dialer_desc">Enables full Telecom InCallService control for mic mute, speakerphone, and call termination without audio recording.</string>
+    <string name="perm_default_dialer_unavailable">Default Phone role is unavailable on this Wi-Fi-only device profile.</string>
+    <string name="call_island_controls_hint">Live answer, decline, end, mute &amp; speakerphone controls appear inside the Dynamic Island capsule during calls.</string>
+
+    <!-- Control Center -->
+    <string name="nav_control_center">Control</string>
+    <string name="control_center_title">Control Center</string>
+    <string name="control_center_subtitle">Quick hardware toggles, live sliders &amp; Android system panels</string>
+    <string name="open_control_center">Control Center</string>
+    <string name="theme_label">Appearance Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="cc_edit_layout">Customize</string>
+    <string name="cc_done_editing">Done</string>
+    <string name="cc_reset_layout">Reset Layout</string>
+    <string name="cc_hidden_controls">Hidden Controls (Tap + to show)</string>
+    <string name="cc_move_earlier">Move earlier</string>
+    <string name="cc_move_later">Move later</string>
+    <string name="cc_hide_tile">Hide control</string>
+    <string name="cc_show_tile">Show control</string>
+
+    <!-- Control Tiles & Status -->
+    <string name="cc_wifi">Wi-Fi</string>
+    <string name="cc_bluetooth">Bluetooth</string>
+    <string name="cc_airplane">Airplane Mode</string>
+    <string name="cc_dnd">Do Not Disturb</string>
+    <string name="cc_silent">Silent Mode</string>
+    <string name="cc_vibrate">Vibrate</string>
+    <string name="cc_ring_normal">Ring On</string>
+    <string name="cc_brightness">Brightness</string>
+    <string name="cc_auto_brightness">Auto</string>
+    <string name="cc_volume">Media Volume</string>
+    <string name="cc_volume_panel">Volume Panel</string>
+    <string name="cc_flashlight">Flashlight</string>
+    <string name="cc_battery_saver">Battery Saver</string>
+    <string name="cc_rotation">Auto-Rotate</string>
+    <string name="cc_rotation_locked">Portrait Lock</string>
+    <string name="cc_screen_record">Screen Record</string>
+    <string name="cc_device_settings">Settings</string>
+    <string name="cc_state_on">On</string>
+    <string name="cc_state_off">Off</string>
+    <string name="cc_state_connected">Connected</string>
+    <string name="cc_state_unavailable">No Flash</string>
+    <string name="cc_opens_panel">System Panel</string>
+    <string name="cc_direct_control">Direct Toggle</string>
+    <string name="cc_needs_write_settings">Allow Modify System Settings to adjust Brightness &amp; Rotation directly</string>
+    <string name="cc_needs_dnd_access">Allow Do Not Disturb Access to toggle DND &amp; Full Silent directly</string>
+    <string name="cc_screen_record_hint">Opened Android Display &amp; Cast settings. To record your screen, swipe down twice from the top bar and tap Screen Record.</string>
+    <string name="cc_torch_busy">Flashlight is currently unavailable or in use by another app.</string>
+    <string name="cc_torch_no_hardware">This device has no rear camera flash unit.</string>
+    <string name="cc_now_playing">Media Playback</string>
+
+    <!-- Bilingual Language Option -->
+    <string name="lang_arabic">العربية</string>
+
+    <!-- Favorite Football Teams -->
+    <string name="football_tab_favorites">Favorites</string>
+    <string name="football_manage_favorites">Manage Teams</string>
+    <string name="football_add_favorite_teams">Select Favorite Teams</string>
+    <string name="football_favorites_empty_title">No Favorite Teams Yet</string>
+    <string name="football_favorites_empty_desc">Select your favorite football clubs or national teams to view only their live scores, goal scorers, and upcoming matches.</string>
+    <string name="football_favorites_no_matches">No live or upcoming matches scheduled right now for your selected favorite teams.</string>
+    <string name="football_favorites_only_badge">Selected Teams Only</string>
+    <string name="football_search_team_hint">Search team name (e.g. Real Madrid, Liverpool, Al Ahly)</string>
+    <string name="football_loading_teams">Loading teams across major leagues…</string>
+    <string name="football_added">Favorite</string>
+    <string name="football_add_team">Add</string>
+    <string name="football_remove_team">Remove</string>
+    <string name="goal_scorer_format">%1$s • %2$s</string>
+    <string name="goal_minute_format">Goal %1$s</string>
+    <string name="goal_unlisted_scorer">Goal Scored</string>
+    <string name="football_all_teams">All Teams</string>
+    <string name="football_loading">Loading live matches…</string>
+    <string name="football_favorites_no_live">No live or today matches for your favorite teams.</string>
+    <string name="football_favorites_no_upcoming">No upcoming fixtures scheduled for your favorite teams in the next 6 days.</string>
+    <string name="football_favorites_upcoming_available">%1$d upcoming fixture(s) found for your favorite teams</string>
+    <string name="football_view_upcoming">View Upcoming</string>
+    <string name="football_view_all_teams">Show All Teams</string>
+    <string name="football_updating">Updating matches…</string>
+    <string name="football_show_all_favorites">Show all (%1$d)</string>
+    <string name="football_show_less">Show less</string>
+    <string name="football_showing_count">Showing %1$d of %2$d</string>
+    <string name="football_load_more">Load more</string>
+
+    <!-- Gaming Hub Pro -->
+    <string name="nav_gaming">Gaming</string>
+    <string name="mode_gaming">Gaming</string>
+    <string name="gaming_title">Gaming Hub Pro</string>
+    <string name="gaming_subtitle">Live hardware telemetry, session timer, focus tools &amp; system shortcuts</string>
+    <string name="gaming_mode_on">Gaming Mode Active</string>
+    <string name="gaming_mode_off">Gaming Mode Ready</string>
+    <string name="gaming_mode_toggle_start">Enable Gaming Mode</string>
+    <string name="gaming_mode_toggle_stop">Exit Gaming Mode</string>
+    <string name="gaming_timer_label">Session Timer</string>
+    <string name="gaming_battery_label">Battery</string>
+    <string name="gaming_ping_label">Network &amp; Ping</string>
+    <string name="gaming_ping_unavailable">Ping unavailable</string>
+    <string name="gaming_fps_label">Display / HUD FPS</string>
+    <string name="gaming_fps_overlay_format">%1$d FPS (HUD) • %2$d Hz</string>
+    <string name="gaming_fps_display_only">%1$d Hz Display</string>
+    <string name="gaming_fps_unsupported">Android hides external app FPS; HUD FPS measures Smart Island overlay only.</string>
+    <string name="gaming_dnd_shortcut">Do Not Disturb</string>
+    <string name="gaming_auto_dnd_label">Auto-DND During Gaming Mode</string>
+    <string name="gaming_auto_dnd_desc">Automatically activates Do Not Disturb when Gaming Mode turns on (requires DND Access).</string>
+    <string name="gaming_keep_screen_on_label">Keep Screen On in Gaming Mode</string>
+    <string name="gaming_keep_screen_on_desc">Prevents display sleep while Gaming Hub or Island Gaming Mode is active.</string>
+    <string name="gaming_hud_fps_label">Overlay HUD FPS Counter</string>
+    <string name="gaming_hud_fps_desc">Reads live Choreographer frame rate of the Smart Island HUD.</string>
+    <string name="gaming_break_reminder_label">Break Reminder</string>
+    <string name="gaming_break_off">Off</string>
+    <string name="gaming_break_mins">%1$dm</string>
+    <string name="gaming_break_alert_body">Gaming session reached %1$d min — time for a quick stretch &amp; eye break.</string>
+    <string name="gaming_break_due_badge">Break Alert Triggered</string>
+    <string name="gaming_save_session">Save &amp; Reset</string>
+    <string name="gaming_laps_label">Session Laps</string>
+    <string name="gaming_net_wifi">Wi-Fi</string>
+    <string name="gaming_net_cellular">Cellular</string>
+    <string name="gaming_net_ethernet">Ethernet</string>
+    <string name="gaming_net_other">Connected</string>
+    <string name="gaming_net_none">Offline</string>
+    <string name="gaming_net_validated">Validated</string>
+    <string name="gaming_net_metered">Metered</string>
+    <string name="gaming_net_link_format">Down %1$d / Up %2$d Mbps</string>
+    <string name="gaming_wifi_signal_format">%1$d dBm • %2$d Mbps</string>
+    <string name="gaming_thermal_ram_label">Thermal &amp; Memory</string>
+    <string name="gaming_thermal_none">Cool</string>
+    <string name="gaming_thermal_light">Warm</string>
+    <string name="gaming_thermal_moderate">Moderate Load</string>
+    <string name="gaming_thermal_severe">Hot (Throttling)</string>
+    <string name="gaming_thermal_critical">Critical Temp</string>
+    <string name="gaming_thermal_unsupported">Thermal sensor unavailable</string>
+    <string name="gaming_ram_format">%1$d / %2$d MB • %3$d Cores</string>
+    <string name="gaming_headroom_format">Headroom %.0f%%</string>
+    <string name="gaming_tools_shortcuts_title">Focus Controls &amp; Shortcuts</string>
+    <string name="gaming_shortcut_volume">Volume</string>
+    <string name="gaming_shortcut_wifi">Wi-Fi</string>
+    <string name="gaming_shortcut_display">Display</string>
+    <string name="gaming_shortcut_battery">Battery</string>
+    <string name="gaming_shortcut_dnd_policy">DND Policy</string>
+    <string name="gaming_stats_title">Session Statistics</string>
+    <string name="gaming_stats_sessions">Sessions</string>
+    <string name="gaming_stats_total_time">Total Time</string>
+    <string name="gaming_stats_longest">Longest</string>
+    <string name="gaming_stats_clear">Clear</string>
+    <string name="gaming_stats_empty">No recorded sessions yet. Sessions lasting 5 seconds or longer appear here automatically when saved or ended.</string>
+    <string name="gaming_session_meta_ping">Avg %1$d ms</string>
+    <string name="gaming_session_meta_temp">Peak %.1f°C</string>
+    <string name="gaming_open_center">Gaming Hub</string>
+    <string name="gaming_mode_standard">Standard</string>
+    <string name="gaming_mode_performance">Performance</string>
+    <string name="gaming_mode_battery">Battery</string>
+    <string name="gaming_mode_unsupported">Standard</string>
+
+    <!-- Islamic Prayer Times Center -->
+    <string name="nav_prayer">Prayer</string>
+    <string name="mode_prayer">Prayer</string>
+    <string name="prayer_channel_name">Prayer Times &amp; Reminders</string>
+    <string name="prayer_title">Islamic Prayer Times</string>
+    <string name="prayer_subtitle">Accurate local prayer times, Hijri calendar &amp; Qibla compass</string>
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+    <string name="prayer_sunrise">Sunrise</string>
+    <string name="prayer_next_label">Next Prayer</string>
+    <string name="prayer_in_countdown">In %1$s</string>
+    <string name="prayer_all_five_title">Daily Prayer Schedule</string>
+    <string name="prayer_hijri_suffix">AH</string>
+    <string name="prayer_open_center">Prayer Hub</string>
+    <string name="prayer_detect_location">Detect Location</string>
+    <string name="prayer_location_needed">Allow Location permission or pick a city in Weather to calculate accurate local prayer times and Qibla direction.</string>
+    <string name="prayer_loading">Calculating accurate local prayer times…</string>
+    <string name="prayer_qibla_title">Qibla Direction Compass</string>
+    <string name="prayer_qibla_bearing">Qibla: %1$d° from North</string>
+    <string name="prayer_qibla_facing">Facing Qibla</string>
+    <string name="prayer_qibla_turn_right">Turn right %1$d°</string>
+    <string name="prayer_qibla_turn_left">Turn left %1$d°</string>
+    <string name="prayer_qibla_no_sensor">Compass sensor unavailable on this device. True Qibla bearing: %1$d°.</string>
+    <string name="prayer_qibla_calibrate">Move device in a figure-8 motion to calibrate compass.</string>
+    <string name="prayer_method_title">Calculation Method</string>
+    <string name="prayer_method_makkah">Umm Al-Qura, Makkah</string>
+    <string name="prayer_method_egypt">Egyptian General Authority</string>
+    <string name="prayer_method_mwl">Muslim World League</string>
+    <string name="prayer_method_isna">ISNA (North America)</string>
+    <string name="prayer_method_karachi">University of Karachi</string>
+    <string name="prayer_method_dubai">Dubai / UAE</string>
+    <string name="prayer_method_qatar">Qatar</string>
+    <string name="prayer_method_kuwait">Kuwait</string>
+    <string name="prayer_method_turkey">Diyanet (Turkey)</string>
+    <string name="prayer_method_moonsighting">Moonsighting Committee</string>
+    <string name="prayer_notif_settings_title">Prayer Notifications</string>
+    <string name="prayer_notify_at_time">Notify when prayer begins</string>
+    <string name="prayer_notify_at_time_desc">Alerts you in Dynamic Island and notifications at the exact Adhan time.</string>
+    <string name="prayer_notify_ten_before">10-minute pre-prayer reminder</string>
+    <string name="prayer_notify_ten_before_desc">Reminds you 10 minutes before each enabled prayer starts.</string>
+    <string name="prayer_per_prayer_toggle">Tap bell icon on any prayer to toggle alerts</string>
+    <string name="prayer_exact_alarm_title">Exact Prayer Alarms Recommended</string>
+    <string name="prayer_exact_alarm_desc">Allow Alarms &amp; Reminders permission so Adhan notifications trigger precisely on time.</string>
+    <string name="prayer_now_notif_title">%1$s Prayer Time</string>
+    <string name="prayer_now_notif_body">It is now time for %1$s (%2$s).</string>
+    <string name="prayer_pre_notif_title">%1$s in 10 Minutes</string>
+    <string name="prayer_pre_notif_body">10 minutes remaining until %1$s prayer (%2$s).</string>
+    <string name="prayer_island_now_banner">%1$s Time</string>
+    <string name="prayer_island_pre_banner">%1$s in 10m</string>
+
+    <!-- Dynamic Island Football Section -->
+    <string name="island_prev_match">Previous match</string>
+    <string name="island_next_match">Next match</string>
+    <string name="island_match_counter">%1$d/%2$d</string>
+    <string name="island_football_events">Match Events</string>
+    <string name="island_football_loading_events">Updating live events…</string>
+    <string name="island_football_no_events">No match events yet</string>
+    <string name="island_event_goal">Goal</string>
+    <string name="island_event_pen">Penalty</string>
+    <string name="island_event_og">Own Goal</string>
+    <string name="island_event_yellow">Yellow Card</string>
+    <string name="island_event_red">Red Card</string>
+    <string name="island_event_sub">Substitution</string>
+    <string name="island_favorites_picker">Favorite Teams</string>
+    <string name="island_favorites_done">Done</string>
+    <string name="island_favorites_hint">Star teams to prioritize their matches first</string>
+    <string name="island_goal_badge">GOAL!</string>
+    <string name="island_favorite_badge">Favorite</string>
+
+    <!-- Islamic Fasting Reminder Center -->
+    <string name="nav_fasting">Fasting</string>
+    <string name="mode_fasting">Fasting</string>
+    <string name="fasting_title">Islamic Fasting Center</string>
+    <string name="fasting_subtitle">Sunnah &amp; obligatory fasting calendar, pre-Fajr alerts &amp; completion log</string>
+    <string name="fasting_open_center">Fasting Hub</string>
+    <string name="fasting_channel_name">Islamic Fasting Reminders</string>
+    <string name="fasting_channel_desc">Evening preparation and pre-Fajr Suhoor reminders for recommended fasting days</string>
+    <string name="fasting_pick_sound_title">Select Fasting Reminder Sound</string>
+
+    <string name="fasting_badge_obligatory">Obligatory (Fard)</string>
+    <string name="fasting_badge_voluntary">Voluntary (Sunnah)</string>
+    <string name="fasting_badge_prohibited">Fasting Prohibited</string>
+    <string name="fasting_short_fard">FARD</string>
+    <string name="fasting_short_sunnah">SUNNAH</string>
+
+    <string name="fasting_cat_mon_thu">Monday &amp; Thursday</string>
+    <string name="fasting_cat_mon_thu_desc">Weekly Sunnah fasting observed on Mondays and Thursdays.</string>
+    <string name="fasting_cat_white_days">White Days (13–15)</string>
+    <string name="fasting_cat_white_days_desc">13th, 14th, and 15th of each Hijri month (excluding 13 Dhul-Hijjah).</string>
+    <string name="fasting_cat_arafah">Day of Arafah (9 Dhul-Hijjah)</string>
+    <string name="fasting_cat_arafah_desc">Virtuous voluntary fast on the 9th of Dhul-Hijjah for non-pilgrims.</string>
+    <string name="fasting_cat_ashura">Tasu\'a &amp; Ashura (9–10 Muharram)</string>
+    <string name="fasting_cat_ashura_desc">Recommended fasting on the 9th and 10th of Muharram.</string>
+    <string name="fasting_cat_shawwal">Six Days of Shawwal</string>
+    <string name="fasting_cat_shawwal_desc">Six voluntary fasting days during Shawwal after Eid al-Fitr.</string>
+    <string name="fasting_cat_dhul_hijjah">First Days of Dhul-Hijjah</string>
+    <string name="fasting_cat_dhul_hijjah_desc">Recommended voluntary fasting during the 1st–8th of Dhul-Hijjah.</string>
+    <string name="fasting_cat_other">Recommended Sunnah Day</string>
+    <string name="fasting_cat_other_desc">Muharram sacred fasts (1st, 11th) and early-to-mid Sha\'ban days.</string>
+    <string name="fasting_cat_ramadan">Ramadan (Obligatory)</string>
+    <string name="fasting_cat_ramadan_desc">Obligatory daily fast throughout the blessed month of Ramadan.</string>
+
+    <string name="fasting_prohibited_eid">Fasting is prohibited on Eid al-Fitr (1 Shawwal) and Eid al-Adha (10 Dhul-Hijjah).</string>
+    <string name="fasting_prohibited_tashreeq">Fasting is prohibited during the Days of Tashreeq (11–13 Dhul-Hijjah).</string>
+
+    <string name="fasting_kind_evening_prep">Evening Preparation</string>
+    <string name="fasting_kind_pre_fajr">Before Fajr (Suhoor)</string>
+
+    <string name="fasting_sound_default">Default</string>
+    <string name="fasting_sound_chime">Soft Chime</string>
+    <string name="fasting_sound_bell">Gentle Bell</string>
+    <string name="fasting_sound_silent">Silent</string>
+    <string name="fasting_sound_custom">Custom</string>
+
+    <string name="fasting_notif_prep_sun_wed_title">Prepare to Fast Tomorrow • %1$s</string>
+    <string name="fasting_notif_prep_title">Fasting Reminder Tomorrow • %1$s</string>
+    <string name="fasting_notif_prefajr_title">Suhoor Reminder • %1$d min before Fajr</string>
+    <string name="fasting_notif_prep_body">%1$s (%2$s) begins at Fajr on %3$s. Make your intention tonight.</string>
+    <string name="fasting_notif_prefajr_body">Suhoor before Fajr for %1$s (%2$s) • %3$s.</string>
+
+    <string name="fasting_island_prep_banner">Tonight Prep: %1$s</string>
+    <string name="fasting_island_prefajr_banner">Suhoor • %1$dm to Fajr</string>
+    <string name="fasting_today_badge">Fasting Today</string>
+    <string name="fasting_today_status_active">Today\'s Fast</string>
+    <string name="fasting_countdown_label">Until Next Fast</string>
+    <string name="fasting_next_recommended_title">Next Recommended Fast</string>
+    <string name="fasting_no_recommended_today">Sunnah &amp; Obligatory Fasting</string>
+    <string name="fasting_iftar_time">Iftar %1$s</string>
+    <string name="fasting_suhoor_fajr_time">Fajr %1$s</string>
+    <string name="fasting_completed_stats">%1$d logged</string>
+    <string name="fasting_shawwal_progress">Shawwal %1$d/6</string>
+    <string name="fasting_mark_today">Mark Today</string>
+    <string name="fasting_completed_badge">Completed</string>
+
+    <string name="fasting_stat_month">This Month</string>
+    <string name="fasting_stat_total">Total Logged</string>
+    <string name="fasting_stat_shawwal">Shawwal</string>
+
+    <string name="fasting_calendar_title">Hijri Fasting Calendar</string>
+    <string name="fasting_calendar_today">Today</string>
+    <string name="fasting_moonsighting_label">Moon-Sighting Adjustment</string>
+    <string name="fasting_moonsighting_desc">Shift Hijri dates by -2 to +2 days to match local crescent sighting.</string>
+    <string name="fasting_offset_format">Offset %1$s d</string>
+    <string name="fasting_legend_obligatory">Obligatory</string>
+    <string name="fasting_legend_voluntary">Voluntary</string>
+    <string name="fasting_legend_prohibited">Prohibited</string>
+    <string name="fasting_legend_completed">Completed</string>
+    <string name="fasting_mark_completed">Mark Day Completed</string>
+    <string name="fasting_unmark_completed">Completed (Tap to Undo)</string>
+    <string name="fasting_manual_tracking_note">Days are never marked automatically — only days you confirm count as completed.</string>
+    <string name="fasting_selected_day_normal">Regular day • Tap below if you observed a voluntary fast.</string>
+
+    <string name="fasting_upcoming_title">Upcoming Fasting Days</string>
+    <string name="fasting_upcoming_empty">No upcoming fasting days enabled in the next 45 days.</string>
+
+    <string name="fasting_reminders_title">Individual Reminder Toggles</string>
+    <string name="fasting_evening_prep_toggle">Sunday &amp; Wednesday Evening Prep</string>
+    <string name="fasting_evening_prep_toggle_desc">Reminds you the evening before Monday, Thursday &amp; enabled fasting days.</string>
+    <string name="fasting_pre_fajr_toggle">Pre-Fajr (Suhoor) Alert</string>
+    <string name="fasting_pre_fajr_toggle_desc">Uses local Fajr time when available (or your fallback Fajr time below).</string>
+
+    <string name="fasting_schedule_sound_title">Reminder Timing &amp; Sound</string>
+    <string name="fasting_evening_prep_time_label">Evening Preparation Time</string>
+    <string name="fasting_pre_fajr_offset_label">Pre-Fajr Lead Time</string>
+    <string name="fasting_fallback_fajr_label">Fallback Fajr Time</string>
+    <string name="fasting_minutes_before">%1$d min before</string>
+    <string name="fasting_sound_label">Notification Sound</string>
+    <string name="fasting_pick_device_sound">Pick Device Sound</string>
+    <string name="fasting_preview_sound">Preview</string>
+    <string name="fasting_stop_preview">Stop</string>
+    <string name="fasting_next_alarm_label">Next Reminder: %1$s</string>
+
+    <string name="fasting_weekday_sun">Su</string>
+    <string name="fasting_weekday_mon">Mo</string>
+    <string name="fasting_weekday_tue">Tu</string>
+    <string name="fasting_weekday_wed">We</string>
+    <string name="fasting_weekday_thu">Th</string>
+    <string name="fasting_weekday_fri">Fr</string>
+    <string name="fasting_weekday_sat">Sa</string>
+    <string name="fasting_saudi_calendar_label">Saudi Arabia (Umm al-Qura)</string>
+    <string name="fasting_standard_calendar_label">Standard Civil Hijri</string>
+    <string name="fasting_calendar_method_title">Hijri Calendar System</string>
+
+    <!-- Samsung Game Booster-Inspired Floating Gaming Panel -->
+    <string name="gaming_capture_channel_name">Screen Capture</string>
+    <string name="gaming_screenshot_notif_text">Capturing gaming screenshot…</string>
+    <string name="gaming_recording_notif_text">Recording screen to Movies/SmartIsland</string>
+    <string name="gaming_stop_recording">Stop</string>
+    <string name="gaming_screenshot_saved">Screenshot saved to Pictures/SmartIsland</string>
+    <string name="gaming_recording_saved">Recording saved to Movies/SmartIsland</string>
+    <string name="gaming_capture_cancelled">Screen capture permission cancelled</string>
+    <string name="gaming_capture_failed">Screen capture unavailable on this device</string>
+    <string name="gaming_shortcut_not_installed">%1$s is not installed on this device</string>
+
+    <string name="gaming_booster_title">Game Booster</string>
+    <string name="gaming_booster_subtitle">Floating overlay above games</string>
+    <string name="gaming_cpu_label">CPU</string>
+    <string name="gaming_gpu_label">GPU</string>
+    <string name="gaming_ram_short_label">RAM</string>
+    <string name="gaming_fps_short_label">FPS / Hz</string>
+    <string name="gaming_battery_short_label">Battery</string>
+    <string name="gaming_ping_short_label">Ping</string>
+    <string name="gaming_metric_unavailable">Unavailable</string>
+    <string name="gaming_cores_short">%1$d Cores</string>
+    <string name="gaming_battery_temp_compact">%1$d%% • %2$.1f°C</string>
+
+    <string name="gaming_modes_title">Game Modes</string>
+    <string name="gaming_mode_balanced">Balanced</string>
+    <string name="gaming_mode_battery_saver">Battery Saver</string>
+
+    <string name="gaming_tools_grid_title">Gaming Tools</string>
+    <string name="gaming_tool_gaming_mode">Gaming Mode</string>
+    <string name="gaming_tool_system_monitor">System Monitor</string>
+    <string name="gaming_tool_floating_menu">Floating Menu</string>
+    <string name="gaming_tool_touch_booster">Touch Booster</string>
+    <string name="gaming_tool_touch_protection">Touch Protection</string>
+    <string name="gaming_tool_screenshot">Screenshot</string>
+    <string name="gaming_tool_screen_record">Screen Record</string>
+    <string name="gaming_tool_prevent_accidental">Lock Edges</string>
+    <string name="gaming_tool_prevent_accidental_full">Prevent Accidental Touches</string>
+    <string name="gaming_tool_timer">Gaming Timer</string>
+    <string name="gaming_recording_active_fmt">REC %1$s</string>
+
+    <string name="gaming_floating_handle_desc">Open floating Game Booster panel</string>
+    <string name="gaming_floating_collapse">Minimize panel</string>
+    <string name="gaming_floating_open_hub">Full Hub</string>
+    <string name="gaming_floating_enable_label">Floating Game Booster Menu</string>
+    <string name="gaming_floating_enable_desc">Show a draggable dark handle above running games while Smart Island overlay is active.</string>
+    <string name="gaming_floating_overlay_required">Allow Overlay Permission and start Smart Island to float over games.</string>
+    <string name="gaming_floating_start_overlay">Start Overlay</string>
+    <string name="gaming_floating_preview_btn">Toggle Floating Panel</string>
+
+    <string name="gaming_quick_shortcuts_title">Quick App Shortcuts</string>
+    <string name="gaming_shortcuts_edit">Edit</string>
+    <string name="gaming_shortcuts_done">Done</string>
+    <string name="gaming_shortcuts_settings">Settings</string>
+    <string name="gaming_shortcuts_add">Add App</string>
+    <string name="gaming_shortcuts_reset">Reset</string>
+    <string name="gaming_shortcuts_empty">No shortcuts yet. Tap Edit or Add App to pick your preferred utility apps manually.</string>
+    <string name="gaming_shortcut_name_hint">App name (e.g. Discord)</string>
+    <string name="gaming_shortcut_pkg_hint">Package ID (e.g. com.discord)</string>
+    <string name="gaming_shortcut_presets_label">Manual App Presets</string>
+    <string name="gaming_shortcut_save">Add Shortcut</string>
+    <string name="gaming_shortcut_remove_desc">Remove %1$s</string>
+
+    <string name="gaming_profiles_title">Game Profiles</string>
+    <string name="gaming_profiles_desc">Manually type a game name to save custom mode, DND, screen, and touch settings for each game.</string>
+    <string name="gaming_profile_name_hint">Type game name…</string>
+    <string name="gaming_profile_save_btn">Save Profile</string>
+    <string name="gaming_profile_default">Default Profile</string>
+    <string name="gaming_profile_active_badge">Profile: %1$s</string>
+    <string name="gaming_profile_delete_desc">Delete %1$s profile</string>
+    <string name="gaming_profiles_empty">No custom game profiles yet. Type any game name above to create its custom profile.</string>
+
+    <string name="gaming_touch_shield_title">Touch Protection Active</string>
+    <string name="gaming_touch_shield_subtitle">Screen touches are locked to prevent accidental taps while your game continues underneath.</string>
+    <string name="gaming_touch_shield_unlock">Unlock Touch</string>
+    <string name="gaming_touch_shield_unlock_btn">Drag or Tap Lock to Unlock</string>
+
+    <!-- Gaming Message Center & Active-Game Visibility -->
+    <string name="gaming_msg_center_title">Message Center</string>
+    <string name="gaming_msg_new_count">%1$d new</string>
+    <string name="gaming_msg_expand_desc">Toggle message center</string>
+    <string name="gaming_msg_hide_previews">Hide message previews</string>
+    <string name="gaming_msg_show_previews">Show message previews</string>
+    <string name="gaming_msg_clear_all">Clear</string>
+    <string name="gaming_msg_clear_desc">Clear gaming messages</string>
+    <string name="gaming_msg_prev_desc">Previous message</string>
+    <string name="gaming_msg_next_desc">Next message</string>
+    <string name="gaming_msg_counter_fmt">%1$d/%2$d</string>
+    <string name="gaming_msg_group_count">%1$d msgs</string>
+    <string name="gaming_msg_hidden_preview">Message content hidden for privacy</string>
+    <string name="gaming_msg_open_chat">Open Chat</string>
+    <string name="gaming_msg_open_whatsapp">Open WhatsApp</string>
+    <string name="gaming_msg_quick_reply">Quick Reply</string>
+    <string name="gaming_msg_reply_hint">Write a quick reply…</string>
+    <string name="gaming_msg_send_desc">Send reply</string>
+    <string name="gaming_msg_mark_read_desc">Mark as read</string>
+    <string name="gaming_msg_empty">No recent messages from WhatsApp, Telegram, Messenger, or X.</string>
+    <string name="gaming_msg_perm_title">Notification access is required to show WhatsApp, Telegram, Messenger, and X messages here.</string>
+    <string name="gaming_msg_perm_btn">Grant Access</string>
+    <string name="gaming_msg_open_unavailable">Could not open %1$s.</string>
+    <string name="gaming_msg_app_whatsapp">WhatsApp</string>
+    <string name="gaming_msg_app_telegram">Telegram</string>
+    <string name="gaming_msg_app_messenger">Messenger</string>
+    <string name="gaming_msg_app_x">X</string>
+    <string name="gaming_leave_game_btn">Leave Game</string>
+    <string name="gaming_start_game_btn">Start Game</string>
+    <string name="gaming_profile_pkg_hint">Optional package ID (e.g. com.game.id)</string>
+    <string name="gaming_floating_active_only_hint">Floating Game Booster stays visible only while a configured game profile is active and hides when you leave the game.</string>
+    <string name="gaming_floating_status_visible">Active over game (%1$s)</string>
+    <string name="gaming_floating_status_standby">Standby — hidden until you start a configured game</string>
+</resources>
+
+
+

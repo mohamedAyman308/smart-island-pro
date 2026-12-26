@@ -1,0 +1,6 @@
+{
+  "name": "Smart Island Pro",
+  "description": "Dynamic Island overlay and live hub for Android devices featuring live football scores, weather, notifications, media controls, and battery status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
